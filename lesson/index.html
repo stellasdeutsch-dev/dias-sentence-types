@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Простые, сложносочинённые, сложноподчинённые, вопросы, приказы и if. Весь гайд на одном коте и одном торте, с озвучкой и заданиями.">
+<meta name="description" content="Один кот, один торт и все типы предложений в английском. С картинками, анимациями и озвучкой.">
 <title>Типы предложений в английском. Кот съел мой торт</title>
 <meta property="og:title" content="Типы предложений в английском. Кот съел мой торт">
-<meta property="og:description" content="Простые, сложносочинённые, сложноподчинённые, вопросы, приказы и if. Весь гайд на одном коте и одном торте, с озвучкой и заданиями.">
+<meta property="og:description" content="Один кот, один торт и все типы предложений в английском. С картинками, анимациями и озвучкой.">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="../media/logo.webp">
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}</style>
@@ -535,6 +535,49 @@ h1{font-size:min(18.4vw,232px)}
   #build .livec .stack{font-size:min(4.7vw,8.4svh,74px)}
 }
 @media (min-width:700px) and (max-width:1079px){.tbl td b{font-size:22px}.tbl td{padding:16px 14px}.tbl .caps i{width:36px;height:20px}.tbl .caps .g1{width:20px}}
+
+/* ===== короткая версия ===== */
+.sec{padding-block:44px}.sub{margin-top:60px}
+h2{margin-bottom:22px}.sub>h3{margin-bottom:20px;font-size:clamp(40px,11.2vw,88px)}
+.hero{padding-top:clamp(28px,5svh,90px);padding-bottom:16px}
+.hero .tag{margin-top:20px}.hcat{width:min(54vw,280px);margin-top:26px}
+.b4{grid-template-columns:1fr 1fr;margin-top:26px}.b4 .bc{height:min(42vw,290px)}
+.b4 .pile{font-size:min(5.6vw,38px)}.b4 .cap{font-family:var(--f);font-size:15px;font-weight:500;padding:8px 14px 12px}.b4 .art{padding:12px 8px 0}.b4 .cake{width:min(27vw,180px)}
+.glue{padding:20px 16px}.gfoot{display:grid;justify-items:start;gap:10px;margin-top:16px}
+.gcount{opacity:0;transition:opacity .5s}.glue.on .gcount{opacity:1}
+.bld{display:grid;gap:16px}
+.bst{background:var(--soft);border-radius:24px;padding:20px 14px;display:grid;grid-template-rows:1fr auto;gap:16px;min-height:370px;overflow:hidden}
+.stack{font-size:min(7.4vw,64px);align-content:center}
+.bru{display:flex;gap:12px;align-items:center}.bru p{margin:0;font-size:17px;line-height:1.3}.bru .say{background:#fff}.bru .say:hover{background:#000}
+.lgd{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 12px;font-size:16px;font-weight:500;color:#000}.lgd>span{display:inline-flex;align-items:center;gap:7px}.lgd .caps i{width:34px;height:20px}.lgd .g1{width:20px!important}
+.kts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kt{border:0;background:var(--bg);color:var(--fg);border-radius:20px;padding:16px 14px;text-align:left;display:grid;gap:14px;align-content:space-between;min-height:104px;transition:scale .6s var(--back),box-shadow .5s var(--quint)}
+.kt:hover{scale:1.02;box-shadow:0 10px 26px rgba(0,0,0,.14)}
+.kt b{color:inherit;font-size:18px;letter-spacing:-.03em;line-height:1.05;hyphens:manual}
+.kt .caps i{width:28px;height:17px}.kt .caps .g1{width:17px}.kt .caps{gap:3px}
+.kt[aria-pressed=true]{box-shadow:inset 0 0 0 4px #000}
+.kt[aria-pressed=true] .caps i{animation:cpj .5s var(--back) backwards}
+.kt .caps i:nth-child(2){animation-delay:.08s!important}.kt .caps i:nth-child(3){animation-delay:.16s!important}.kt .caps i:nth-child(4){animation-delay:.24s!important}.kt .caps i:nth-child(5){animation-delay:.32s!important}
+@keyframes cpj{from{transform:translateY(-16px) scale(.4)}}
+#mxOut{min-height:0;gap:20px;justify-items:center}#mxOut>div{width:100%}#mxOut .cat{width:min(58vw,320px);height:auto}
+.robline{font-size:clamp(34px,10.4vw,92px);min-height:2.3em}
+.quiz{min-height:0}.qout{display:grid;gap:12px;justify-items:start}.qout:empty{display:none}.qout .ex{width:100%}
+.qend{display:grid;gap:18px}.qend h3{margin-bottom:16px}.qcat{width:min(50vw,240px)}.qcat svg{width:100%;height:auto}
+.fin h2{margin:0}
+.b4 .bc[href="#build"] .cap{color:var(--green)}
+@media (min-width:700px){
+  .sec{padding-block:64px}.sub{margin-top:84px}h2{margin-bottom:32px}.sub>h3{margin-bottom:28px}
+  .b4{grid-template-columns:repeat(4,1fr);gap:14px}.b4 .bc{height:min(27vw,300px)}.b4 .huge{font-size:min(8.4vw,110px)}.b4 .pile{font-size:min(3.6vw,42px)}.b4 .cake{width:min(17vw,190px)}
+  .bst{padding:32px;min-height:460px}.kt{padding:20px;min-height:130px}.kt b{font-size:24px}.kt .caps i{width:46px;height:26px}.kt .caps .g1{width:26px}.bru p{font-size:20px}
+  #mxOut{grid-template-columns:auto 1fr;align-items:center;padding:36px;column-gap:40px}#mxOut .cat{width:min(34vw,380px);grid-row:1/3}#mxEx{align-self:end}#mxB{align-self:start}
+  .qend{grid-template-columns:auto 1fr;gap:36px;align-items:center}
+}
+@media (min-width:1080px){
+  .sec{padding-block:96px}.sub{margin-top:110px}
+  .bld{grid-template-columns:1.25fr .75fr;gap:24px;align-items:stretch}.bld>div:last-child{display:grid;grid-template-rows:auto 1fr}.bld .kts{align-content:stretch}
+  .b4 .bc{height:280px}
+  .glue{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center;padding:48px}.gfoot{margin:0}
+}
 </style>
 
 </head>
@@ -612,330 +655,79 @@ h1{font-size:min(18.4vw,232px)}
 <symbol id="i-zap" viewBox="0 0 24 24" fill="none"><path d="M3.99999 13.9996C3.81076 14.0003 3.62522 13.9472 3.46495 13.8466C3.30467 13.746 3.17623 13.602 3.09454 13.4313C3.01286 13.2606 2.98129 13.0702 3.00349 12.8823C3.0257 12.6944 3.10077 12.5166 3.21999 12.3696L13.12 2.16968C13.1943 2.08396 13.2955 2.02604 13.407 2.00541C13.5185 1.98479 13.6337 2.00269 13.7337 2.05618C13.8337 2.10968 13.9126 2.19558 13.9573 2.29979C14.0021 2.404 14.0101 2.52033 13.98 2.62968L12.06 8.64968C12.0034 8.8012 11.9844 8.9642 12.0046 9.12469C12.0248 9.28517 12.0837 9.43836 12.1761 9.57111C12.2685 9.70385 12.3918 9.8122 12.5353 9.88684C12.6788 9.96149 12.8382 10.0002 13 9.99964H20C20.1892 9.99904 20.3748 10.0521 20.535 10.1527C20.6953 10.2533 20.8238 10.3973 20.9054 10.568C20.9871 10.7387 21.0187 10.9291 20.9965 11.117C20.9743 11.3049 20.8992 11.4827 20.78 11.6296L10.88 21.8296C10.8057 21.9154 10.7045 21.9733 10.593 21.9939C10.4815 22.0145 10.3663 21.9966 10.2663 21.9431C10.1663 21.8896 10.0874 21.8037 10.0427 21.6995C9.99791 21.5953 9.98991 21.479 10.02 21.3696L11.94 15.3496C11.9966 15.1981 12.0156 15.0351 11.9954 14.8746C11.9752 14.7141 11.9163 14.561 11.8239 14.4282C11.7315 14.2955 11.6082 14.1871 11.4647 14.1125C11.3212 14.0378 11.1617 13.9991 11 13.9996H3.99999Z" fill="currentColor"/></symbol></svg><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="cat-mini" viewBox="0 0 244 166"><path d="M192 124C236 122 240 74 214 52" fill="none" stroke="#000" stroke-width="15" stroke-linecap="round"/><path d="M28 66 33 22q2-9 10-4l28 22ZM84 40l30-20q8-5 9 4l3 34Z" fill="#000" stroke="#000" stroke-width="6" stroke-linejoin="round"/><rect x="14" y="38" width="196" height="118" rx="59" fill="#000"/><ellipse cx="52" cy="86" rx="17" ry="19" fill="#6BFF91"/><ellipse cx="104" cy="86" rx="17" ry="19" fill="#6BFF91"/><ellipse cx="54" cy="86" rx="5" ry="14"/><ellipse cx="106" cy="86" rx="5" ry="14"/></symbol></svg><header class="hdr">
   <div class="wrap">
     <a class="logo" href="#start" aria-label="В начало"><svg viewBox="0 0 244 166" aria-hidden="true"><use href="#cat-mini"/></svg>Батон</a>
-    <nav class="nav" aria-label="Разделы">
-      <a href="#two">Что это</a><a href="#clause">Основа</a><a href="#build">4 сборки</a><a href="#voice">4 цели</a><a href="#if">If</a><a href="#mistakes">Ошибки</a><a href="#quiz">Задания</a>
-    </nav>
+    <nav class="nav" aria-label="Разделы"><a href="#why">Клей</a><a href="#build">Четыре сборки</a><a href="#voice">Четыре голоса</a><a href="#rob">Вопросы</a><a href="#quiz">Задания</a></nav>
     <button class="burger" type="button" aria-label="Меню" aria-expanded="false"><svg class="ic o" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg><svg class="ic xx" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
   </div>
   <div class="prog" aria-hidden="true"><i></i></div>
 </header>
-<div class="menu" id="menu">
-  <a href="#two">Что это</a><a href="#why">Зачем</a><a href="#clause">Основа</a><a href="#build">Четыре сборки</a><a href="#chat">Неполные фразы</a><a href="#voice">Четыре цели</a><a href="#if">If</a><a href="#mistakes">Ошибки</a><a href="#exc">Исключения</a><a href="#quiz">Задания</a>
-</div>
+<div class="menu" id="menu"><a href="#why">Клей</a><a href="#build">Четыре сборки</a><a href="#voice">Четыре голоса</a><a href="#rob">Вопросы</a><a href="#quiz">Задания</a></div>
 
 <main id="start">
-
 <section class="hero wrap">
   <h1><span class="a">Кот</span> <span class="b">съел</span><br><span class="c">мой</span> <span class="d">торт.</span></h1>
-  <p class="tag">Все типы предложений в английском на одном преступлении</p>
+  <p class="tag">Все типы предложений в английском. Один кот, один торт</p>
   <div class="hcat" data-cat="crumb"><svg class="cat" data-m="crumb" viewBox="0 0 244 166" role="img" aria-label="Чёрный кот Батон"><path class="tail" d="M192 124C236 122 240 74 214 52" fill="none" stroke="#000" stroke-width="15" stroke-linecap="round"/><path d="M28 66 33 22q2-9 10-4l28 22ZM84 40l30-20q8-5 9 4l3 34Z" fill="#000" stroke="#000" stroke-width="6" stroke-linejoin="round"/><rect x="14" y="38" width="196" height="118" rx="59" fill="#000"/><g class="eye"><ellipse cx="52" cy="86" rx="17" ry="19" fill="#6BFF91"/><ellipse class="pup" cx="54" cy="86" rx="5" ry="14" fill="#000"/><rect class="lid" x="33" y="65" width="38" height="20" fill="#000"/></g><g class="eye"><ellipse cx="104" cy="86" rx="17" ry="19" fill="#6BFF91"/><ellipse class="pup" cx="106" cy="86" rx="5" ry="14" fill="#000"/><rect class="lid" x="85" y="65" width="38" height="20" fill="#000"/></g><g class="shut" fill="none" stroke="#6BFF91" stroke-width="5" stroke-linecap="round"><path d="M38 88q14 12 28 0M90 88q14 12 28 0"/></g><path d="M72 106h12l-6 7Z" fill="#FFAAC7" stroke="#FFAAC7" stroke-width="3" stroke-linejoin="round"/><path d="M78 115q-7 10-16 4M78 115q7 10 16 4" fill="none" stroke="#FFAAC7" stroke-width="3" stroke-linecap="round"/><g class="crumb"><circle cx="98" cy="126" r="6" fill="#FFAAC7"/><circle cx="88" cy="133" r="4" fill="#fff"/><circle cx="56" cy="128" r="4" fill="#DFD5CB"/><circle cx="66" cy="134" r="3" fill="#FFAAC7"/><circle cx="110" cy="118" r="3" fill="#fff"/></g><g class="zz" fill="#000" font-family="Inter Tight,sans-serif" font-weight="600"><text x="132" y="28" font-size="26">z</text><text x="150" y="10" font-size="34">z</text></g></svg></div>
-  <div class="live mono"><i></i><span>Расследование идёт</span><hr><span>10 заданий в конце</span></div>
-  <div class="bento">
-    <div>
-      <a class="bc h1x" href="#two" style="--bg:var(--pink);--fg:var(--red)"><span class="art"><span class="huge">4×4</span></span><span class="cap"><span>Шестнадцать версий</span><span>Что это</span></span></a>
-      <a class="bc h2x" href="#build" style="--bg:var(--red);--fg:var(--pink)"><span class="art"><span class="pile"><i>cat</i><i class="g2">and</i><i>cake</i><i class="g2">because</i><i>me</i></span></span><span class="cap"><span>Как собрать</span><span>4 сборки</span></span></a>
-    </div>
-    <div>
-      <a class="bc h2x" href="#clause" style="--bg:var(--forest);--fg:var(--green)"><span class="art"><svg class="cake" viewBox="0 0 240 210" aria-hidden="true"><defs><mask id="ck"><rect width="240" height="210" fill="#fff"/><circle class="bite" cx="22" cy="92" r="34" fill="#000"/><circle class="bite" cx="60" cy="66" r="36" fill="#000"/><circle class="bite" cx="46" cy="138" r="38" fill="#000"/><circle class="bite" cx="104" cy="104" r="40" fill="#000"/></mask></defs><g mask="url(#ck)"><path d="M20 78 196 44q22 12 24 34v96q0 8-8 8H28q-8 0-8-8Z" fill="#DFD5CB"/><path d="M20 78 196 44q22 12 24 34v22H20Z" fill="#FFAAC7"/><path d="M20 98h200v10q-8 16-17 0-8 22-17 0-8 12-17 0-8 26-17 0-8 12-17 0-8 20-17 0-8 12-17 0-8 24-17 0-8 12-17 0-8 18-17 0-8 10-13 0Z" fill="#FFAAC7"/><rect x="20" y="134" width="200" height="14" fill="#FE432A"/></g><circle cx="176" cy="32" r="18" fill="#FE432A"/><path d="M178 16q4-12 16-14" stroke="#6BFF91" stroke-width="5" fill="none" stroke-linecap="round"/><rect x="6" y="186" width="228" height="12" rx="6" fill="#6BFF91"/></svg></span><span class="cap"><span>Вещдок №1</span><span>Основа</span></span></a>
-      <a class="bc h1x" href="#voice" style="--bg:var(--blue);--fg:var(--pink)"><span class="art"><span class="huge">.?!</span></span><span class="cap"><span>Голос свидетеля</span><span>4 цели</span></span></a>
-    </div>
-    <div class="third">
-      <a class="bc h3x" href="#if" style="--bg:var(--lime);--fg:var(--forest)"><span class="art"><span class="huge">if</span></span><span class="cap"><span>А если бы</span><span>4 условия</span></span></a>
-      <a class="bc h3x" href="#mistakes" style="--bg:var(--plum);--fg:var(--pink)"><span class="art"><span class="huge strike">Is cold</span></span><span class="cap"><span>Ложные показания</span><span>Ошибки</span></span></a>
-      <a class="bc h3x" href="#quiz" style="--bg:var(--sand);--fg:var(--forest)"><span class="art"><span class="huge">10</span></span><span class="cap"><span>Допрос</span><span>Задания</span></span></a>
-    </div>
+  <div class="bento b4">
+    <a class="bc" href="#why" style="--bg:var(--red);--fg:var(--pink)"><span class="art"><span class="pile"><i>cat</i><i class="g2">and</i><i>cake</i></span></span><span class="cap"><span>Клей</span></span></a>
+    <a class="bc" href="#build" style="--bg:var(--forest);--fg:var(--green)"><span class="art"><svg class="cake" viewBox="0 0 240 210" aria-hidden="true"><defs><mask id="ck"><rect width="240" height="210" fill="#fff"/><circle class="bite" cx="22" cy="92" r="34" fill="#000"/><circle class="bite" cx="60" cy="66" r="36" fill="#000"/><circle class="bite" cx="46" cy="138" r="38" fill="#000"/><circle class="bite" cx="104" cy="104" r="40" fill="#000"/></mask></defs><g mask="url(#ck)"><path d="M20 78 196 44q22 12 24 34v96q0 8-8 8H28q-8 0-8-8Z" fill="#DFD5CB"/><path d="M20 78 196 44q22 12 24 34v22H20Z" fill="#FFAAC7"/><path d="M20 98h200v10q-8 16-17 0-8 22-17 0-8 12-17 0-8 26-17 0-8 12-17 0-8 20-17 0-8 12-17 0-8 24-17 0-8 12-17 0-8 18-17 0-8 10-13 0Z" fill="#FFAAC7"/><rect x="20" y="134" width="200" height="14" fill="#FE432A"/></g><circle cx="176" cy="32" r="18" fill="#FE432A"/><path d="M178 16q4-12 16-14" stroke="#6BFF91" stroke-width="5" fill="none" stroke-linecap="round"/><rect x="6" y="186" width="228" height="12" rx="6" fill="#6BFF91"/></svg></span><span class="cap"><span>Четыре сборки</span></span></a>
+    <a class="bc" href="#voice" style="--bg:var(--blue);--fg:var(--pink)"><span class="art"><span class="huge">.?!</span></span><span class="cap"><span>Четыре голоса</span></span></a>
+    <a class="bc" href="#rob" style="--bg:var(--lime);--fg:var(--forest)"><span class="art"><span class="huge" lang="en">Did?</span></span><span class="cap"><span>Вопросы</span></span></a>
   </div>
 </section>
 
-<section class="sec" id="two"><div class="wrap">
-  <div class="top2">
-    <h2>Два вопроса к любой фразе</h2>
-    <div class="lead"><p>Терминов в этой теме восемь. Сложносочинённое, сложноподчинённое. Звучит как диагноз.</p><p>Расслабься. Любое предложение отвечает на два вопроса. Как оно собрано? И зачем ты его говоришь?</p></div>
-  </div>
-  <div class="mx">
-    <div class="mxg">
-      <div><p class="mxq">Как собрано?</p><div class="row" id="mxA"></div></div>
-      <div><p class="mxq">Зачем сказано?</p><div class="row" id="mxB"></div></div>
-      <p>Четыре на четыре. Один кот, один торт, <span class="num">16</span> предложений. Понажимай.</p>
-    </div>
-    <div class="mxout" id="mxOut"><svg class="cat" data-m="wide" viewBox="0 0 244 166" role="img" aria-label="Чёрный кот Батон"><path class="tail" d="M192 124C236 122 240 74 214 52" fill="none" stroke="#000" stroke-width="15" stroke-linecap="round"/><path d="M28 66 33 22q2-9 10-4l28 22ZM84 40l30-20q8-5 9 4l3 34Z" fill="#000" stroke="#000" stroke-width="6" stroke-linejoin="round"/><rect x="14" y="38" width="196" height="118" rx="59" fill="#000"/><g class="eye"><ellipse cx="52" cy="86" rx="17" ry="19" fill="#6BFF91"/><ellipse class="pup" cx="54" cy="86" rx="5" ry="14" fill="#000"/><rect class="lid" x="33" y="65" width="38" height="20" fill="#000"/></g><g class="eye"><ellipse cx="104" cy="86" rx="17" ry="19" fill="#6BFF91"/><ellipse class="pup" cx="106" cy="86" rx="5" ry="14" fill="#000"/><rect class="lid" x="85" y="65" width="38" height="20" fill="#000"/></g><g class="shut" fill="none" stroke="#6BFF91" stroke-width="5" stroke-linecap="round"><path d="M38 88q14 12 28 0M90 88q14 12 28 0"/></g><path d="M72 106h12l-6 7Z" fill="#FFAAC7" stroke="#FFAAC7" stroke-width="3" stroke-linejoin="round"/><path d="M78 115q-7 10-16 4M78 115q7 10 16 4" fill="none" stroke="#FFAAC7" stroke-width="3" stroke-linecap="round"/><g class="crumb"><circle cx="98" cy="126" r="6" fill="#FFAAC7"/><circle cx="88" cy="133" r="4" fill="#fff"/><circle cx="56" cy="128" r="4" fill="#DFD5CB"/><circle cx="66" cy="134" r="3" fill="#FFAAC7"/><circle cx="110" cy="118" r="3" fill="#fff"/></g><g class="zz" fill="#000" font-family="Inter Tight,sans-serif" font-weight="600"><text x="132" y="28" font-size="26">z</text><text x="150" y="10" font-size="34">z</text></g></svg><div id="mxEx" aria-live="polite"></div></div>
-  </div>
-  <div class="legend" aria-label="Цвета в примерах">
-    <span><span class="s">синий</span> кто</span><span><span class="v">красный</span> что делает</span><span><span class="x">зелёный</span> помощник</span><span><span class="e">розовый</span> окончание</span><span><span class="g">лайм</span> клей</span>
-  </div>
-  <p class="mono" style="margin-top:14px;color:var(--mute)">Эти цвета работают на всей странице. Кот выдуманный. Торт, к сожалению, тоже.</p>
-</div></section>
-
 <section class="sec" id="why"><div class="wrap">
-  <div class="top2">
-    <h2>Зачем тебе это</h2>
-    <div class="lead"><p>Короткие фразы спасают на кассе. А потом ты рассказываешь подруге про кота, и выходит телеграмма.</p><p>Пришёл. Торт нет. Кот спит. Точка. Стоп. Целую.</p></div>
-  </div>
+  <h2>Три обрубка. Одна мысль</h2>
   <div class="glue" id="glue">
     <div class="gluebox">
       <div class="tele" lang="en"><span>I got home.</span><span>The cake was gone.</span><span>The cat was asleep.</span></div>
       <p class="one" lang="en"><span class="g">When</span> <span class="s">I</span> <span class="v">got</span> home, <span class="s">the cake</span> <span class="v">was</span> gone, <span class="g">and</span> <span class="s">the cat</span> <span class="v">was</span> asleep.</p>
     </div>
-    <div class="gfoot"><span class="gcount" aria-live="polite">Три обрубка. Кассирша поймёт.</span><span class="row"><button class="btn dark" type="button" id="glueBtn">Склеить</button><button class="say" type="button" data-say="When I got home, the cake was gone, and the cat was asleep." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button></span></div>
-  </div>
-  <p style="margin-top:20px">Когда я пришёл домой, торта не было, а кот спал. Слова почти те же. Клея на два слова больше. А звучишь ты уже как человек, у которого есть мысль.</p>
-</div></section>
-
-<section class="sec" id="clause"><div class="wrap">
-  <div class="top2">
-    <h2>Кто и что сделал</h2>
-    <div class="lead"><p>Предложение держится на паре. <span class="s">Кто</span> и <span class="v">что делает</span>. Пару зовут <b lang="en">clause</b>.</p><p>Русский легко теряет половину пары и живёт дальше. Английский без неё даже с кровати не встанет.</p></div>
-  </div>
-  <div class="lanes">
-    <div class="lane" style="--bg:var(--steel);--fg:var(--plum)"><span class="rp">Холодно.</span><p class="why">Погоде в русском никто не нужен. В английском на смену выходит it. Ничего не значит. Просто сидит на месте хозяина.</p><div class="ep"><p lang="en"><span class="drop"><span class="s">It</span></span> <span class="drop"><span class="v">is</span></span> cold.</p><button class="say" type="button" data-say="It is cold." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button></div></div>
-    <div class="lane" style="--bg:var(--pink);--fg:var(--plum)"><span class="rp">Я студентка.</span><p class="why">В русском глагола нет. В английском он есть всегда. Маленький, скучный, но есть.</p><div class="ep"><p lang="en"><span class="s">I</span> <span class="drop"><span class="v">am</span></span> <span class="drop">a</span> student.</p><button class="say" type="button" data-say="I am a student." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button></div></div>
-    <div class="lane" style="--bg:var(--lime);--fg:var(--forest)"><span class="rp">Вечереет.</span><p class="why">Одно русское слово. Четыре английских. Англичанину за темноту тоже нужен ответственный.</p><div class="ep"><p lang="en"><span class="drop"><span class="s">It</span></span> <span class="drop"><span class="x">is</span></span> <span class="drop"><span class="v">getting</span></span> dark.</p><button class="say" type="button" data-say="It is getting dark." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button></div></div>
-    <div class="lane" style="--bg:var(--sand);--fg:var(--forest)"><span class="rp">Торта нет.</span><p class="why">Что-то есть или чего-то нет? Начинай с there is. Даже если на тарелке одни крошки.</p><div class="ep"><p lang="en"><span class="drop"><span class="s">There</span></span> <span class="drop"><span class="v">is</span></span> no cake.</p><button class="say" type="button" data-say="There is no cake." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button></div></div>
-  </div>
-  <div class="sub panel rob" id="order" style="--bg:var(--sand)">
-    <h3>Место решает, кто кого съел</h3>
-    <div class="robline" lang="en" id="orderLine" aria-live="polite"><span class="s">The cat</span><span class="v">ate</span><span class="o">the fish.</span></div>
-    <p id="orderRu">Кот съел рыбу. Обычный вторник.</p>
-    <div class="row"><button class="btn dark" type="button" id="orderBtn"><svg class="ic " aria-hidden="true"><use href="#i-arrow-left-right"/></svg>Поменять местами</button><span id="orderSay"></span></div>
-    <p>“Рыбу съел кот” и “кот съел рыбу” в русском про одно и то же: окончания подстрахуют. В английском окончаний почти нет. Кто стоит первым, тот и ест.</p>
+    <div class="gfoot"><span class="row"><button class="btn dark" type="button" id="glueBtn">Склеить</button><button class="say" type="button" data-say="When I got home, the cake was gone, and the cat was asleep." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button></span><span class="gcount">Когда я пришёл домой, торта не было, а кот спал.</span></div>
   </div>
 </div></section>
 
 <section class="sec" id="build"><div class="wrap">
-  <div class="top2">
-    <h2>Четыре сборки</h2>
-    <div class="lead"><p>Представь капсулы. Чёрная живёт одна и прекрасно себя чувствует. Розовая без хозяина не может. Лаймовая это клей.</p><p>Листай. Они сами соберутся.</p></div>
-  </div>
-  <div class="scene" data-scene="build"><div class="stage">
-    <div class="viz" aria-hidden="true"><div class="stack" lang="en">
+  <h2>Собери из капсул</h2>
+  <div class="bld">
+    <div class="bst"><div class="stack" lang="en" id="stk">
       <div class="cr" data-on="0 1 2 3"><div><span class="cap1">The cat ate my cake</span></div></div>
       <div class="cr" data-on="2 3"><div><span class="cap1 gl">because</span></div></div>
       <div class="cr" data-on="2 3"><div><span class="cap1 dep">it was on the table</span></div></div>
       <div class="cr" data-on="1 3"><div><span class="cap1 gl">and</span></div></div>
       <div class="cr" data-on="1 3"><div><span class="cap1 rr">I ate his fish</span></div></div>
-    </div></div>
+    </div><div class="bru" id="bRu" aria-live="polite"></div></div>
     <div>
-      <div class="steps">
-        <div class="stepc"><h3>Простое</h3><p class="nm" lang="en">Simple sentence</p><p>Одна пара. Кто и что сделал. Одна чёрная капсула, один кот, один торт.</p><div class="ex"><button class="say" type="button" data-say="The cat ate my cake." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="s">The cat</span> <span class="v">ate</span> my cake.</p><p class="ru">Кот съел мой торт. (Пока без мотива.)</p></div></div></div>
-        <div class="stepc"><h3>Сложносочинённое</h3><p class="nm" lang="en">Compound sentence</p><p>Две чёрные капсулы и клей. Каждая проживёт и одна. Но вместе им веселее.</p><div class="ex"><button class="say" type="button" data-say="The cat ate my cake, and I ate his fish." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="s">The cat</span> <span class="v">ate</span> my cake, <span class="g">and</span> <span class="s">I</span> <span class="v">ate</span> his fish.</p><p class="ru">Кот съел мой торт, а я съел его рыбу. (Счёт 1:1.)</p></div></div></div>
-        <div class="stepc"><h3>Сложноподчинённое</h3><p class="nm" lang="en">Complex sentence</p><p>Чёрная главная, розовая при ней. Скажи “потому что он лежал на столе” и замолчи. Вот, все ждут.</p><div class="ex"><button class="say" type="button" data-say="The cat ate my cake because it was on the table." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="s">The cat</span> <span class="v">ate</span> my cake <span class="g">because</span> <span class="s">it</span> <span class="v">was</span> on the table.</p><p class="ru">Кот съел мой торт, потому что он лежал на столе. (Адвокат кота доволен.)</p></div></div></div>
-        <div class="stepc"><h3>Смешанное</h3><p class="nm" lang="en">Compound-complex sentence</p><p>Две чёрные и хотя бы одна розовая. Звучит страшно. Ты так говоришь по-русски каждый день.</p><div class="ex"><button class="say" type="button" data-say="The cat ate my cake because it was on the table, and I ate his fish." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="s">The cat</span> <span class="v">ate</span> my cake <span class="g">because</span> <span class="s">it</span> <span class="v">was</span> on the table, <span class="g">and</span> <span class="s">I</span> <span class="v">ate</span> his fish.</p><p class="ru">Кот съел мой торт, потому что он лежал на столе, а я съел его рыбу.</p></div></div></div>
-      </div>
-      <div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-    </div>
-  </div></div>
-
-  <div class="sub">
-    <div class="top2"><h3>Длинное тоже бывает простым</h3><p>Считай пары, а слова пусть лежат. Потяни бегунок и попробуй сломать простое предложение.</p></div>
-    <div class="panel stretch" style="--bg:var(--green);--fg:var(--forest)">
-      <div id="stEx" aria-live="polite"></div>
-      <input type="range" min="0" max="5" value="0" step="1" id="stR" aria-label="Длина предложения">
-      <div class="row" style="justify-content:space-between;align-items:center"><span>Слов: <span class="num" id="stN">5</span></span><span>Пар: <span class="num">1</span></span><span>Тип: <b>простое</b></span></div>
+      <p class="lgd"><span><span class="caps" aria-hidden="true"><i></i></span>сама</span><span><span class="caps" aria-hidden="true"><i class="g1"></i></span>клей</span><span><span class="caps" aria-hidden="true"><i class="d1"></i></span>не может одна</span></p>
+      <div class="kts" id="bT"><button class="kt" type="button" aria-pressed="false" style="--bg:var(--soft);--fg:var(--black)"><span class="caps" aria-hidden="true"><i></i></span><b>Простое</b></button><button class="kt" type="button" aria-pressed="false" style="--bg:var(--steel);--fg:var(--plum)"><span class="caps" aria-hidden="true"><i></i><i class="g1"></i><i></i></span><b>Сложно&shy;сочинённое</b></button><button class="kt" type="button" aria-pressed="false" style="--bg:var(--sand);--fg:var(--forest)"><span class="caps" aria-hidden="true"><i></i><i class="g1"></i><i class="d1"></i></span><b>Сложно&shy;подчинённое</b></button><button class="kt" type="button" aria-pressed="false" style="--bg:var(--green);--fg:var(--forest)"><span class="caps" aria-hidden="true"><i></i><i class="g1"></i><i class="d1"></i><i class="g1"></i><i></i></span><b>Смешанное</b></button></div>
     </div>
   </div>
-
-  <div class="sub">
-    <div class="top2"><h3>Клей для равных</h3><p>Сложносочинённое клеят четыре слова. У каждого свой характер. Перед клеем обычно запятая.</p></div>
-    <div class="cards c2 c4">
-      <div class="card" style="--bg:var(--blue);--fg:var(--pink)"><span class="bgt" lang="en" aria-hidden="true">and</span><h3 lang="en">and</h3><p>Добавляет. Было одно событие, стало два. Добрый, безотказный.</p><div class="ex"><button class="say" type="button" data-say="I sleep, and the cat eats." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="s">I</span> <span class="v">sleep</span>, <span class="g">and</span> <span class="s">the cat</span> <span class="v">eats</span>.</p><p class="ru">Я сплю, а кот ест.</p></div></div></div>
-      <div class="card" style="--bg:var(--red);--fg:#000"><span class="bgt" lang="en" aria-hidden="true">but</span><h3 lang="en">but</h3><p>Спорит. Всё, что было до него, уже не считается. Как в отношениях.</p><div class="ex"><button class="say" type="button" data-say="I love my cat, but he is a thief." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="s">I</span> <span class="v">love</span> my cat, <span class="g">but</span> <span class="s">he</span> <span class="v">is</span> a thief.</p><p class="ru">Я люблю своего кота, но он вор.</p></div></div></div>
-      <div class="card" style="--bg:var(--lime);--fg:var(--forest)"><span class="bgt" lang="en" aria-hidden="true">or</span><h3 lang="en">or</h3><p>Даёт выбор. Иногда это угроза, но вежливая.</p><div class="ex"><button class="say" type="button" data-say="Give me the cake, or I&#x27;ll call your mum." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="v">Give</span> me the cake, <span class="g">or</span> <span class="s">I</span><span class="x">'ll</span> <span class="v">call</span> your mum.</p><p class="ru">Отдай торт, или я позвоню твоей маме.</p></div></div></div>
-      <div class="card" style="--bg:var(--forest);--fg:var(--green)"><span class="bgt" lang="en" aria-hidden="true">so</span><h3 lang="en">so</h3><p>Тянет вывод. Сначала причина, потом последствия. И крошки.</p><div class="ex"><button class="say" type="button" data-say="He was hungry, so he ate it." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="s">He</span> <span class="v">was</span> hungry, <span class="g">so</span> <span class="s">he</span> <span class="v">ate</span> it.</p><p class="ru">Он был голодный, поэтому съел его.</p></div></div></div>
-    </div>
-    <div class="two" style="margin-top:12px">
-      <div class="panel"><h4>Когда запятая не нужна</h4><p>Второй пары нет? Тогда и запятой нет. Хозяин один, дела два.</p><div class="ex"><button class="say" type="button" data-say="I came home and ate the fish." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="s">I</span> <span class="v">came</span> home <span class="g">and</span> <span class="v">ate</span> the fish.</p><p class="ru">Я пришёл домой и съел рыбу. (Чужую.)</p></div></div></div>
-      <div class="panel"><h4>Вся семья</h4><p>Учителя зовут их FANBOYS: for, and, nor, but, or, yet, so. Первые четыре дня тебе хватит and, but, or и so. Yet это but в пиджаке. For и nor сидят в книгах и редко выходят.</p><div class="ex"><button class="say" type="button" data-say="It was late, yet nobody wanted to sleep." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="s">It</span> <span class="v">was</span> late, <span class="g">yet</span> <span class="s">nobody</span> <span class="v">wanted</span> to sleep.</p><p class="ru">Было поздно, но спать никто не хотел.</p></div></div></div>
-    </div>
-  </div>
-
-  <div class="sub">
-    <div class="top2"><h3>Клей для неравных</h3><p>Этот клей делает из нормального предложения зависимое. Выбери слово и посмотри, что оно скажет.</p></div>
-    <div class="panel" id="sub">
-      <div class="row" id="subP"></div>
-      <div class="swap" id="swap" lang="en" aria-live="polite"></div>
-      <p id="subRu"></p>
-      <div class="row" style="align-items:center"><button class="btn dark" type="button" id="swapBtn"><svg class="ic " aria-hidden="true"><use href="#i-repeat"/></svg>Поменять половинки</button><span id="subSay"></span></div>
-      <p id="subNote"></p>
-    </div>
-    <div class="two" style="margin-top:12px">
-      <div class="panel" style="--bg:var(--pink);--fg:var(--plum)"><h4>Запятая по-английски</h4><p>Зависимая впереди? Ставь запятую. Главная впереди? Обычно без запятой.</p><div class="ex"><button class="say" type="button" data-say="Because I left it on the table, the cat ate it." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="g">Because</span> <span class="s">I</span> <span class="v">left</span> it on the table, <span class="s">the cat</span> <span class="v">ate</span> it.</p><p class="ru">Из-за того, что я оставил его на столе, кот его съел.</p></div></div><div class="ex"><button class="say" type="button" data-say="The cat ate it because I left it on the table." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="s">The cat</span> <span class="v">ate</span> it <span class="g">because</span> <span class="s">I</span> <span class="v">left</span> it on the table.</p><p class="ru">Кот съел его, потому что я оставил его на столе. (В русском запятая. В английском тишина.)</p></div></div></div>
-      <div class="panel" style="--bg:var(--steel);--fg:var(--plum)"><h4>Тут учёные дерутся</h4><p>Хвост that I bought yesterday рассказывает только про торт. Одни справочники говорят: значит, простое. Другие считают пары и пишут: сложноподчинённое. В учебниках обычно побеждают вторые. Я с ними.</p><div class="ex"><button class="say" type="button" data-say="The cat ate the cake that I bought yesterday." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="s">The cat</span> <span class="v">ate</span> the cake <span class="g">that</span> <span class="s">I</span> <span class="v">bought</span> yesterday.</p><p class="ru">Кот съел торт, который я купил вчера.</p></div></div></div>
-    </div>
-  </div>
-
-  <div class="sub">
-    <h3 style="margin-bottom:24px">Вся сборка в одной таблице</h3>
-    <table class="tbl" id="tbl">
-      <thead><tr><th>Тип</th><th>Из чего</th><th>Пример</th></tr></thead>
-      <tbody>
-        <tr><td><b>Простое</b><small lang="en">simple</small></td><td><span class="caps"><i></i></span></td><td><div class="ex"><button class="say" type="button" data-say="I like cake." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="s">I</span> <span class="v">like</span> cake.</p><p class="ru">Я люблю торт.</p></div></div></td></tr>
-        <tr><td><b>Сложно&shy;сочинённое</b><small lang="en">compound</small></td><td><span class="caps"><i></i><i class="g1"></i><i></i></span></td><td><div class="ex"><button class="say" type="button" data-say="I like cake, and I eat it every evening." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="s">I</span> <span class="v">like</span> cake, <span class="g">and</span> <span class="s">I</span> <span class="v">eat</span> it every evening.</p><p class="ru">Я люблю торт и ем его каждый вечер.</p></div></div></td></tr>
-        <tr><td><b>Сложно&shy;подчинённое</b><small lang="en">complex</small></td><td><span class="caps"><i></i><i class="g1"></i><i class="d1"></i></span></td><td><div class="ex"><button class="say" type="button" data-say="I eat cake because I am sad." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="s">I</span> <span class="v">eat</span> cake <span class="g">because</span> <span class="s">I</span> <span class="v">am</span> sad.</p><p class="ru">Я ем торт, потому что мне грустно.</p></div></div></td></tr>
-        <tr><td><b>Смешанное</b><small lang="en">compound-complex</small></td><td><span class="caps"><i></i><i class="g1"></i><i class="d1"></i><i class="g1"></i><i></i></span></td><td><div class="ex"><button class="say" type="button" data-say="I eat cake because I am sad, and it helps." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="s">I</span> <span class="v">eat</span> cake <span class="g">because</span> <span class="s">I</span> <span class="v">am</span> sad, <span class="g">and</span> <span class="s">it</span> <span class="v">helps</span>.</p><p class="ru">Я ем торт, потому что мне грустно, и это помогает.</p></div></div></td></tr>
-      </tbody>
-    </table>
-  </div>
-</div></section>
-
-<section class="sec" id="chat"><div class="wrap">
-  <div class="top2">
-    <h2>А в жизни половину глотают</h2>
-    <div class="lead"><p>Я четвёртый год живу в Риме и каждый день говорю по-английски с людьми из разных стран. Полными предложениями дома не говорит никто.</p><p>Нажми на сообщение. Покажу, что проглотили.</p></div>
-  </div>
-  <div class="chat" id="chatBox" lang="en"></div>
-  <p style="margin-top:20px">Бывают и фразы вообще без пары: <b lang="en">Wow!</b> <b lang="en">Good night.</b> <b lang="en">Fire!</b> Когда горит, подлежащее не ищут. Другу так писать можно. В письме на работу и в эссе верни всё на место.</p>
 </div></section>
 
 <section class="sec" id="voice"><div class="wrap">
-  <div class="top2">
-    <h2>Четыре цели</h2>
-    <div class="lead"><p>Теперь второй вопрос. Зачем ты открываешь рот?</p><p>Сообщить. Спросить. Выплеснуть. Приказать. Пятого пока не придумали.</p></div>
-  </div>
-  <div class="cards c2 c4">
-    <div class="card lo" style="--bg:var(--sand);--fg:var(--forest)"><span class="bgt" aria-hidden="true">.</span><h3>Сообщить</h3><p>Повествовательное. Факт и точка. Почти всё, что ты говоришь за день, вот такое.</p><div class="ex"><button class="say" type="button" data-say="The cat ate my cake." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="s">The cat</span> <span class="v">ate</span> my cake.</p><p class="ru">Кот съел мой торт.</p></div></div></div>
-    <div class="card lo" style="--bg:var(--blue);--fg:var(--pink)"><span class="bgt" aria-hidden="true">?</span><h3>Спросить</h3><p>Вопросительное. Помощник выбегает вперёд, хозяин отходит.</p><div class="ex"><button class="say" type="button" data-say="Did the cat eat my cake?" aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="x">Did</span> <span class="s">the cat</span> <span class="v">eat</span> my cake?</p><p class="ru">Кот съел мой торт?</p></div></div></div>
-    <div class="card lo" style="--bg:var(--red);--fg:#000"><span class="bgt" aria-hidden="true">!</span><h3>Выплеснуть</h3><p>Восклицательное. Информации ноль, эмоций вагон.</p><div class="ex"><button class="say" type="button" data-say="What a greedy cat!" aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en">What a greedy cat!</p><p class="ru">Какой жадный кот!</p></div></div></div>
-    <div class="card lo" style="--bg:var(--forest);--fg:var(--green)"><span class="bgt" aria-hidden="true">!!</span><h3>Приказать</h3><p>Побудительное. Начинается сразу с глагола. Ты и так понимаешь, что это тебе.</p><div class="ex"><button class="say" type="button" data-say="Give me back my cake!" aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="v">Give</span> me back my cake!</p><p class="ru">Верни мой торт!</p></div></div></div>
-  </div>
-
-  <div class="sub">
-    <div class="top2"><h3>Помощник обокрал глагол</h3><p>У глагола было окончание. Пришёл помощник, забрал его себе и встал впереди. Глагол остался голый. Нажми “Вопрос” и посмотри на ограбление.</p></div>
-    <div class="panel rob" id="rob" style="--bg:var(--steel)">
-      <div class="row" id="robV" lang="en"></div>
-      <div class="robline" id="robLine" lang="en" aria-live="polite"></div>
-      <p id="robRu"></p>
-      <div class="row" id="robM"></div>
-      <p id="robWhy"></p>
-    </div>
-    <div class="exs c2" style="margin-top:12px">
-      <div class="ex"><button class="say" type="button" data-say="Why did the cat eat the cake?" aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en">Why <span class="x">did</span> <span class="s">the cat</span> <span class="v">eat</span> the cake?</p><p class="ru">Почему кот съел торт? (Вопросительное слово впереди всех. Дальше тот же порядок.)</p></div></div>
-      <div class="ex"><button class="say" type="button" data-say="Where is my cake?" aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en">Where <span class="v">is</span> <span class="s">my cake</span>?</p><p class="ru">Где мой торт? (С is помощник не нужен, он сам справится.)</p></div></div>
-      <div class="ex"><button class="say" type="button" data-say="You didn&#x27;t eat it, did you?" aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="s">You</span> <span class="x">didn't</span> <span class="v">eat</span> it, <span class="x">did</span> <span class="s">you</span>?</p><p class="ru">Ты же его не ел, правда? (Хвостик. Вопрос, на который уже знают ответ.)</p></div></div>
-      <div class="ex"><button class="say" type="button" data-say="Do you want tea or coffee?" aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="x">Do</span> <span class="s">you</span> <span class="v">want</span> tea or coffee?</p><p class="ru">Ты хочешь чай или кофе? (Отвечать “yes” весело, но бесполезно.)</p></div></div>
-    </div>
-  </div>
-
-  <div class="sub">
-    <div class="top2"><h3>What кричит на предмет, How на качество</h3><p>Смотри, что стоит следом. Есть предмет? Бери what. Только прилагательное? Бери how. Дальше порядок обычный: кто, потом что делает. Переворачивать не надо.</p></div>
-    <div class="two">
-      <div class="panel" style="--bg:var(--pink);--fg:var(--plum)"><h3 lang="en">What</h3><div class="ex"><button class="say" type="button" data-say="What a greedy cat!" aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en">What a greedy cat!</p><p class="ru">Какой жадный кот!</p></div></div><div class="ex"><button class="say" type="button" data-say="What big eyes!" aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en">What big eyes!</p><p class="ru">Какие большие глаза! (Глаз много, артикля a нет.)</p></div></div><div class="ex"><button class="say" type="button" data-say="What a greedy cat he is!" aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en">What a greedy cat <span class="s">he</span> <span class="v">is</span>!</p><p class="ru">Какой же он жадный кот!</p></div></div></div>
-      <div class="panel" style="--bg:var(--lime);--fg:var(--forest)"><h3 lang="en">How</h3><div class="ex"><button class="say" type="button" data-say="How cute!" aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en">How cute!</p><p class="ru">Как мило!</p></div></div><div class="ex"><button class="say" type="button" data-say="How greedy he is!" aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en">How greedy <span class="s">he</span> <span class="v">is</span>!</p><p class="ru">Какой же он жадный!</p></div></div><div class="ex"><button class="say" type="button" data-say="How quickly he eats!" aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en">How quickly <span class="s">he</span> <span class="v">eats</span>!</p><p class="ru">Как же быстро он ест!</p></div></div></div>
-    </div>
-  </div>
-
-  <div class="sub">
-    <div class="top2"><h3>Приказ можно погладить</h3><p>Хозяин в приказе спрятан: это you. Двигай бегунок, пока тебе не захотят отдать торт.</p></div>
-    <div class="panel" style="--bg:var(--sand);--fg:var(--forest)">
-      <div class="pol"><div id="polCat"><svg class="cat" data-m="wide" viewBox="0 0 244 166" role="img" aria-label="Чёрный кот Батон"><path class="tail" d="M192 124C236 122 240 74 214 52" fill="none" stroke="#000" stroke-width="15" stroke-linecap="round"/><path d="M28 66 33 22q2-9 10-4l28 22ZM84 40l30-20q8-5 9 4l3 34Z" fill="#000" stroke="#000" stroke-width="6" stroke-linejoin="round"/><rect x="14" y="38" width="196" height="118" rx="59" fill="#000"/><g class="eye"><ellipse cx="52" cy="86" rx="17" ry="19" fill="#6BFF91"/><ellipse class="pup" cx="54" cy="86" rx="5" ry="14" fill="#000"/><rect class="lid" x="33" y="65" width="38" height="20" fill="#000"/></g><g class="eye"><ellipse cx="104" cy="86" rx="17" ry="19" fill="#6BFF91"/><ellipse class="pup" cx="106" cy="86" rx="5" ry="14" fill="#000"/><rect class="lid" x="85" y="65" width="38" height="20" fill="#000"/></g><g class="shut" fill="none" stroke="#6BFF91" stroke-width="5" stroke-linecap="round"><path d="M38 88q14 12 28 0M90 88q14 12 28 0"/></g><path d="M72 106h12l-6 7Z" fill="#FFAAC7" stroke="#FFAAC7" stroke-width="3" stroke-linejoin="round"/><path d="M78 115q-7 10-16 4M78 115q7 10 16 4" fill="none" stroke="#FFAAC7" stroke-width="3" stroke-linecap="round"/><g class="crumb"><circle cx="98" cy="126" r="6" fill="#FFAAC7"/><circle cx="88" cy="133" r="4" fill="#fff"/><circle cx="56" cy="128" r="4" fill="#DFD5CB"/><circle cx="66" cy="134" r="3" fill="#FFAAC7"/><circle cx="110" cy="118" r="3" fill="#fff"/></g><g class="zz" fill="#000" font-family="Inter Tight,sans-serif" font-weight="600"><text x="132" y="28" font-size="26">z</text><text x="150" y="10" font-size="34">z</text></g></svg></div><div><div id="polEx" aria-live="polite"></div></div></div>
-      <input type="range" min="0" max="5" value="0" id="polR" aria-label="Вежливость">
-      <p id="polNote"></p>
-    </div>
-    <div class="exs c2" style="margin-top:12px">
-      <div class="ex"><button class="say" type="button" data-say="Don&#x27;t touch the cake!" aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="x">Don't</span> <span class="v">touch</span> the cake!</p><p class="ru">Не трогай торт! (Запрет это don't и глагол. Даже для одного кота.)</p></div></div>
-      <div class="ex"><button class="say" type="button" data-say="Let&#x27;s eat the cake." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="x">Let's</span> <span class="v">eat</span> the cake.</p><p class="ru">Давай съедим торт. (Приказ, в котором ты тоже участвуешь.)</p></div></div>
-    </div>
-  </div>
+  <h2>Один кот. Четыре голоса</h2>
+  <div class="mxout" id="mxOut"><svg class="cat" data-m="wide" viewBox="0 0 244 166" role="img" aria-label="Чёрный кот Батон"><path class="tail" d="M192 124C236 122 240 74 214 52" fill="none" stroke="#000" stroke-width="15" stroke-linecap="round"/><path d="M28 66 33 22q2-9 10-4l28 22ZM84 40l30-20q8-5 9 4l3 34Z" fill="#000" stroke="#000" stroke-width="6" stroke-linejoin="round"/><rect x="14" y="38" width="196" height="118" rx="59" fill="#000"/><g class="eye"><ellipse cx="52" cy="86" rx="17" ry="19" fill="#6BFF91"/><ellipse class="pup" cx="54" cy="86" rx="5" ry="14" fill="#000"/><rect class="lid" x="33" y="65" width="38" height="20" fill="#000"/></g><g class="eye"><ellipse cx="104" cy="86" rx="17" ry="19" fill="#6BFF91"/><ellipse class="pup" cx="106" cy="86" rx="5" ry="14" fill="#000"/><rect class="lid" x="85" y="65" width="38" height="20" fill="#000"/></g><g class="shut" fill="none" stroke="#6BFF91" stroke-width="5" stroke-linecap="round"><path d="M38 88q14 12 28 0M90 88q14 12 28 0"/></g><path d="M72 106h12l-6 7Z" fill="#FFAAC7" stroke="#FFAAC7" stroke-width="3" stroke-linejoin="round"/><path d="M78 115q-7 10-16 4M78 115q7 10 16 4" fill="none" stroke="#FFAAC7" stroke-width="3" stroke-linecap="round"/><g class="crumb"><circle cx="98" cy="126" r="6" fill="#FFAAC7"/><circle cx="88" cy="133" r="4" fill="#fff"/><circle cx="56" cy="128" r="4" fill="#DFD5CB"/><circle cx="66" cy="134" r="3" fill="#FFAAC7"/><circle cx="110" cy="118" r="3" fill="#fff"/></g><g class="zz" fill="#000" font-family="Inter Tight,sans-serif" font-weight="600"><text x="132" y="28" font-size="26">z</text><text x="150" y="10" font-size="34">z</text></g></svg><div id="mxEx" aria-live="polite"></div><div class="row" id="mxB"></div></div>
 </div></section>
 
-<section class="sec" id="if"><div class="wrap">
-  <div class="top2">
-    <h2>If и машина времени</h2>
-    <div class="lead"><p>Условные предложения это те же сложноподчинённые. Клей if. Их четыре, и нумеруют их с нуля. Программисты постарались.</p><p>Крути стрелку. Чем дальше от правды, тем дальше в прошлое уезжает глагол.</p></div>
-  </div>
-  <div class="scene" data-scene="clock" id="clock"><div class="stage"><div class="clk">
-    <div class="viz" aria-hidden="true">
-      <svg class="dial" viewBox="0 0 600 600">
-        <text class="ghost" x="300" y="436" text-anchor="middle">0</text>
-        <g id="ticks" stroke="#cfcfcf" stroke-width="3"></g>
-        <circle id="ring" cx="300" cy="300" r="262" fill="none" stroke="#FF591D" stroke-width="22" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" transform="rotate(-90 300 300)"/>
-        <g id="hand"><line x1="300" y1="300" x2="300" y2="96" stroke="#FF591D" stroke-width="22" stroke-linecap="round"/><circle cx="300" cy="300" r="30" fill="#FF591D"/></g>
-      </svg>
-    </div>
-    <div>
-      <div class="steps">
-        <div class="stepc"><h3>Ноль: всегда</h3><div class="frm"><span class="i">if + настоящее</span><span>настоящее</span></div><p>Закон природы. Греешь воду, она кипит. Оставляешь еду, кот её ест.</p><div class="ex"><button class="say" type="button" data-say="If I leave food on the table, the cat eats it." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="g">If</span> <span class="s">I</span> <span class="v">leave</span> food on the table, <span class="s">the cat</span> <span class="v">eat</span><span class="e">s</span> it.</p><p class="ru">Если я оставляю еду на столе, кот её съедает.</p></div></div></div>
-        <div class="stepc"><h3>Один: реально</h3><div class="frm"><span class="i">if + настоящее</span><span>will + глагол</span></div><p>План на будущее. Торта ещё нет, но кот уже в курсе.</p><div class="ex"><button class="say" type="button" data-say="If I buy a new cake, the cat will eat it." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="g">If</span> <span class="s">I</span> <span class="v">buy</span> a new cake, <span class="s">the cat</span> <span class="x">will</span> <span class="v">eat</span> it.</p><p class="ru">Если я куплю новый торт, кот его съест.</p></div></div></div>
-        <div class="stepc"><h3>Два: мечты</h3><div class="frm"><span class="i">if + прошедшее</span><span>would + глагол</span></div><p>Прошедшее тут для расстояния. Речь про сейчас, просто в другой вселенной.</p><div class="ex"><button class="say" type="button" data-say="If the cat paid rent, I would forgive him." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="g">If</span> <span class="s">the cat</span> <span class="v">paid</span> rent, <span class="s">I</span> <span class="x">would</span> <span class="v">forgive</span> him.</p><p class="ru">Если бы кот платил за квартиру, я бы его простил.</p></div></div></div>
-        <div class="stepc"><h3>Три: поздно</h3><div class="frm"><span class="i">if + had + 3 форма</span><span>would have + 3 форма</span></div><p>Торта нет, дверь была открыта. Остаётся лежать ночью и прокручивать.</p><div class="ex"><button class="say" type="button" data-say="If I had closed the door, the cat wouldn&#x27;t have eaten it." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="g">If</span> <span class="s">I</span> <span class="x">had</span> <span class="v">closed</span> the door, <span class="s">the cat</span> <span class="x">wouldn't have</span> <span class="v">eaten</span> it.</p><p class="ru">Если бы я закрыл дверь, кот бы его не съел.</p></div></div></div>
-      </div>
-      <div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-    </div>
-  </div></div></div>
-  <div class="cards c3" style="margin-top:24px">
-    <div class="card lo" style="--bg:var(--red);--fg:#000"><h4>После if нет will</h4><p>В русском два будущих: если куплю, съест. В английском в половине с if время настоящее. Will живёт через дорогу.</p><div class="ex"><button class="say" type="button" data-say="If I see him, I will call you." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="g">If</span> <span class="s">I</span> <span class="v">see</span> him, <span class="s">I</span> <span class="x">will</span> <span class="v">call</span> you.</p><p class="ru">Если я его увижу, я тебе позвоню.</p></div></div></div>
-    <div class="card lo" style="--bg:var(--blue);--fg:var(--pink)"><h4 lang="en">If I were you</h4><p>В мечтах were работает на всех: I were, he were, the cat were. Was тоже услышишь, но в советах берут were.</p><div class="ex"><button class="say" type="button" data-say="If I were you, I would lock the fridge." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="g">If</span> <span class="s">I</span> <span class="v">were</span> you, <span class="s">I</span> <span class="x">would</span> <span class="v">lock</span> the fridge.</p><p class="ru">На твоём месте я бы закрыл холодильник на замок.</p></div></div></div>
-    <div class="card lo" style="--bg:var(--green);--fg:var(--forest)"><h4>Половинки меняются</h4><p>If впереди, запятая есть. If в середине, запятой нет. Правило то же, что у because.</p><div class="ex"><button class="say" type="button" data-say="The cat will eat it if I buy a new cake." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="s">The cat</span> <span class="x">will</span> <span class="v">eat</span> it <span class="g">if</span> <span class="s">I</span> <span class="v">buy</span> a new cake.</p><p class="ru">Кот его съест, если я куплю новый торт.</p></div></div></div>
-  </div>
-</div></section>
-
-<section class="sec" id="mistakes"><div class="wrap">
-  <div class="top2">
-    <h2>Где мы палимся</h2>
-    <div class="lead"><p>Восемь ошибок, по которым русскоязычного слышно через стенку. Родной язык тихо подсказывает. И подсказывает неправильно.</p><p>Исправь в голове. Потом переверни.</p></div>
-  </div>
-  <div class="flips f4">
-<div class="fc" style="--bg:var(--red);--fg:#000"><div class="fi"><button class="fa" type="button" aria-label="Перевернуть: Is cold today."><span class="q" lang="en">Is cold today.</span><span class="o">Сегодня холодно.</span><span class="t"><svg class="ic " aria-hidden="true"><use href="#i-rotate-ccw"/></svg>Переверни и проверь</span></button><div class="fb" inert><div class="ex"><button class="say" type="button" data-say="It is cold today." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="s">It</span> <span class="v">is</span> cold today.</p><p class="ru">Сегодня холодно.</p></div></div><span class="y">Потерялся хозяин. В русском его и не было, вот рука и не тянется. Погода, время, расстояние: ставь it.</span><span class="back">Обратно</span></div></div></div>
-<div class="fc" style="--bg:var(--blue);--fg:var(--pink)"><div class="fi"><button class="fa" type="button" aria-label="Перевернуть: I came home, the cat was asleep."><span class="q" lang="en">I came home, the cat was asleep.</span><span class="o">Пришёл, а кот спит.</span><span class="t"><svg class="ic " aria-hidden="true"><use href="#i-rotate-ccw"/></svg>Переверни и проверь</span></button><div class="fb" inert><div class="ex"><button class="say" type="button" data-say="I came home, and the cat was asleep." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="s">I</span> <span class="v">came</span> home, <span class="g">and</span> <span class="s">the cat</span> <span class="v">was</span> asleep.</p><p class="ru">Я пришёл домой, а кот спал.</p></div></div><span class="y">Одна запятая две чёрные капсулы не держит. Нужен клей или точка. На экзамене за это снимают.</span><span class="back">Обратно</span></div></div></div>
-<div class="fc" style="--bg:var(--lime);--fg:var(--forest)"><div class="fi"><button class="fa" type="button" aria-label="Перевернуть: You like cats?"><span class="q" lang="en">You like cats?</span><span class="o">Ты любишь кошек?</span><span class="t"><svg class="ic " aria-hidden="true"><use href="#i-rotate-ccw"/></svg>Переверни и проверь</span></button><div class="fb" inert><div class="ex"><button class="say" type="button" data-say="Do you like cats?" aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="x">Do</span> <span class="s">you</span> <span class="v">like</span> cats?</p><p class="ru">Ты любишь кошек?</p></div></div><span class="y">Одной интонацией можно, если удивляешься. Обычный вопрос просит помощника вперёд.</span><span class="back">Обратно</span></div></div></div>
-<div class="fc" style="--bg:var(--plum);--fg:var(--pink)"><div class="fi"><button class="fa" type="button" aria-label="Перевернуть: Although he is small, but he eats a lot."><span class="q" lang="en">Although he is small, but he eats a lot.</span><span class="o">Хотя он маленький, но ест много.</span><span class="t"><svg class="ic " aria-hidden="true"><use href="#i-rotate-ccw"/></svg>Переверни и проверь</span></button><div class="fb" inert><div class="ex"><button class="say" type="button" data-say="Although he is small, he eats a lot." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="g">Although</span> <span class="s">he</span> <span class="v">is</span> small, <span class="s">he</span> <span class="v">eat</span><span class="e">s</span> a lot.</p><p class="ru">Хотя он маленький, ест он много.</p></div></div><span class="y">Клей нужен один. Although уже сказало “хотя”. But пришёл на занятое место.</span><span class="back">Обратно</span></div></div></div>
-<div class="fc" style="--bg:var(--sand);--fg:var(--forest)"><div class="fi"><button class="fa" type="button" aria-label="Перевернуть: If I will buy a cake, I will hide it."><span class="q" lang="en">If I will buy a cake, I will hide it.</span><span class="o">Если куплю торт, спрячу.</span><span class="t"><svg class="ic " aria-hidden="true"><use href="#i-rotate-ccw"/></svg>Переверни и проверь</span></button><div class="fb" inert><div class="ex"><button class="say" type="button" data-say="If I buy a cake, I will hide it." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="g">If</span> <span class="s">I</span> <span class="v">buy</span> a cake, <span class="s">I</span> <span class="x">will</span> <span class="v">hide</span> it.</p><p class="ru">Если я куплю торт, я его спрячу.</p></div></div><span class="y">Два will на одно предложение. Первый лишний. После if настоящее, даже когда речь про завтра.</span><span class="back">Обратно</span></div></div></div>
-<div class="fc" style="--bg:var(--forest);--fg:var(--green)"><div class="fi"><button class="fa" type="button" aria-label="Перевернуть: I don&#x27;t know where is my cake."><span class="q" lang="en">I don't know where is my cake.</span><span class="o">Не знаю, где мой торт.</span><span class="t"><svg class="ic " aria-hidden="true"><use href="#i-rotate-ccw"/></svg>Переверни и проверь</span></button><div class="fb" inert><div class="ex"><button class="say" type="button" data-say="I don&#x27;t know where my cake is." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="s">I</span> <span class="x">don't</span> <span class="v">know</span> <span class="g">where</span> <span class="s">my cake</span> <span class="v">is</span>.</p><p class="ru">Я не знаю, где мой торт.</p></div></div><span class="y">Вопрос спрятался внутрь фразы и перестал быть вопросом. Порядок обычный: сначала торт, потом is.</span><span class="back">Обратно</span></div></div></div>
-<div class="fc" style="--bg:var(--pink);--fg:var(--plum)"><div class="fi"><button class="fa" type="button" aria-label="Перевернуть: I ate it. Because I was hungry."><span class="q" lang="en">I ate it. Because I was hungry.</span><span class="o">Съел. Потому что хотел есть.</span><span class="t"><svg class="ic " aria-hidden="true"><use href="#i-rotate-ccw"/></svg>Переверни и проверь</span></button><div class="fb" inert><div class="ex"><button class="say" type="button" data-say="I ate it because I was hungry." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="s">I</span> <span class="v">ate</span> it <span class="g">because</span> <span class="s">I</span> <span class="v">was</span> hungry.</p><p class="ru">Я съел его, потому что хотел есть.</p></div></div><span class="y">Розовая капсула осталась одна на улице. В чате сойдёт. В эссе верни её хозяину.</span><span class="back">Обратно</span></div></div></div>
-<div class="fc" style="--bg:var(--steel);--fg:var(--plum)"><div class="fi"><button class="fa" type="button" aria-label="Перевернуть: What a beautiful cats!"><span class="q" lang="en">What a beautiful cats!</span><span class="o">Какие красивые кошки!</span><span class="t"><svg class="ic " aria-hidden="true"><use href="#i-rotate-ccw"/></svg>Переверни и проверь</span></button><div class="fb" inert><div class="ex"><button class="say" type="button" data-say="What beautiful cats!" aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en">What beautiful cats!</p><p class="ru">Какие красивые кошки!</p></div></div><span class="y">A значит один. Кошек две. Убери a, и всё станет красиво.</span><span class="back">Обратно</span></div></div></div>
-  </div>
-</div></section>
-
-<section class="sec" id="exc"><div class="wrap">
-  <div class="top2">
-    <h2>Кому закон не писан</h2>
-    <div class="lead"><p>Шесть фраз, которые ломают правила выше. И правы при этом.</p></div>
-  </div>
-  <div class="cards c2 c3">
-    <div class="card lo" style="--bg:var(--blue);--fg:var(--pink)"><h4>Who без помощника</h4><p>Спрашиваешь, кто это сделал? Did не зови. Who сам и есть хозяин, порядок обычный.</p><div class="ex"><button class="say" type="button" data-say="Who ate the cake?" aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="s">Who</span> <span class="v">ate</span> the cake?</p><p class="ru">Кто съел торт?</p></div></div></div>
-    <div class="card lo" style="--bg:var(--lime);--fg:var(--forest)"><h4>Вопрос одной бровью</h4><p>Порядок как в факте, голос вверх. Так удивляются. Информацию не ищут, её уже не хотят знать.</p><div class="ex"><button class="say" type="button" data-say="You ate the whole cake?" aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="s">You</span> <span class="v">ate</span> the whole cake?</p><p class="ru">Ты съел весь торт?</p></div></div></div>
-    <div class="card lo" style="--bg:var(--red);--fg:#000"><h4>Вопрос без ответа</h4><p>Риторический. По форме вопрос, по смыслу обида. Отвечать опасно.</p><div class="ex"><button class="say" type="button" data-say="Who needs cake anyway?" aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="s">Who</span> <span class="v">needs</span> cake anyway?</p><p class="ru">Да кому вообще нужен этот торт?</p></div></div></div>
-    <div class="card lo" style="--bg:var(--forest);--fg:var(--green)"><h4>Приказ с хозяином</h4><p>Обычно you прячут. Но иногда приказывают всем сразу, и тогда хозяин виден. Глагол без s.</p><div class="ex"><button class="say" type="button" data-say="Nobody move!" aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="s">Nobody</span> <span class="v">move</span>!</p><p class="ru">Никому не двигаться!</p></div></div></div>
-    <div class="card lo" style="--bg:var(--sand);--fg:var(--forest)"><h4>If, который вышел</h4><p>В третьем условном if можно выгнать. Тогда had встаёт на его место. Звучит как в кино про адвокатов.</p><div class="ex"><button class="say" type="button" data-say="Had I known, I would have hidden it." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en"><span class="x">Had</span> <span class="s">I</span> <span class="v">known</span>, <span class="s">I</span> <span class="x">would have</span> <span class="v">hidden</span> it.</p><p class="ru">Знай я об этом, я бы его спрятал.</p></div></div></div>
-    <div class="card lo" style="--bg:var(--plum);--fg:var(--pink)"><h4>Never впереди</h4><p>Вынесешь never в начало, и порядок станет как в вопросе. А это факт. Просто очень торжественный.</p><div class="ex"><button class="say" type="button" data-say="Never have I seen such a cat." aria-label="Послушать"><svg class="ic " aria-hidden="true"><use href="#i-volume-2"/></svg></button><div><p class="en" lang="en">Never <span class="x">have</span> <span class="s">I</span> <span class="v">seen</span> such a cat.</p><p class="ru">Никогда я не видел такого кота.</p></div></div></div>
-  </div>
-
-  <div class="sub">
-    <div class="top2"><h3>Три вопроса, и тип готов</h3><p>Шпаргалка на случай паники. Выбери фразу и смотри, как её раскалывают.</p></div>
-    <div class="det">
-      <div class="opts" id="detS" lang="en"></div>
-      <ol class="dq" id="detQ"><li><span>Сколько пар “кто и что делает”?</span><b></b></li><li><span>Есть розовая капсула, которая одна не живёт?</span><b></b></li><li><span>Сколько чёрных?</span><b></b></li><li><span>Вердикт</span><b></b></li></ol>
-    </div>
+<section class="sec" id="rob"><div class="wrap">
+  <h2>Вопрос ворует хвост</h2>
+  <div class="panel rob" style="--bg:var(--steel)">
+    <div class="row" id="robV" lang="en"></div>
+    <div class="robline" id="robLine" lang="en" aria-live="polite"></div>
+    <div id="robRu"></div>
+    <div class="row" id="robM"></div>
   </div>
 </div></section>
 
 <section class="sec" id="quiz"><div class="wrap">
-  <div class="top2">
-    <h2>Допрос</h2>
-    <div class="lead"><p>Десять заданий. Все разные. После ошибки объясню, почему. После правильного ответа тоже объясню. Остановить меня нельзя.</p></div>
-  </div>
+  <h2>Допрос. Три&nbsp;вопроса</h2>
   <div class="quiz" id="qz" aria-live="polite"></div>
-</div></section>
-
-<section class="sec" id="end"><div class="wrap">
-  <div class="top2">
-    <h2>Дело закрыто</h2>
-    <div class="lead"><p>Кот признан виновным. Срок получил условный. (Тут была шутка про if.)</p></div>
-  </div>
-  <div class="sumup">
-    <div style="--bg:var(--sand);--fg:var(--forest)"><svg class="ic " aria-hidden="true"><use href="#i-puzzle"/></svg><p>Ищи пару. <span class="s">Кто</span> и <span class="v">что делает</span>. Нет пары, нет предложения.</p></div>
-    <div style="--bg:var(--steel);--fg:var(--plum)"><svg class="ic " aria-hidden="true"><use href="#i-layers-2"/></svg><p>Одна пара простое. Две равных сложносочинённое. Одна висит на другой сложноподчинённое. Всё сразу смешанное.</p></div>
-    <div style="--bg:var(--pink);--fg:var(--plum)"><svg class="ic " aria-hidden="true"><use href="#i-message-circle"/></svg><p>Цели четыре. Сообщить, спросить, выплеснуть, приказать.</p></div>
-    <div style="--bg:var(--lime);--fg:var(--forest)"><svg class="ic " aria-hidden="true"><use href="#i-clock"/></svg><p>После if нет will. Чем нереальнее, тем глубже в прошлое.</p></div>
-    <div style="--bg:var(--green);--fg:var(--forest)"><svg class="ic " aria-hidden="true"><use href="#i-link-2"/></svg><p>Зависимая впереди, ставь запятую. Сзади, не ставь.</p></div>
-  </div>
 </div></section>
 
 
 <section class="sec" id="bye"><div class="wrap fin">
   <div data-cat="sleep"><svg class="cat" data-m="sleep" viewBox="0 0 244 166" role="img" aria-label="Чёрный кот Батон"><path class="tail" d="M192 124C236 122 240 74 214 52" fill="none" stroke="#000" stroke-width="15" stroke-linecap="round"/><path d="M28 66 33 22q2-9 10-4l28 22ZM84 40l30-20q8-5 9 4l3 34Z" fill="#000" stroke="#000" stroke-width="6" stroke-linejoin="round"/><rect x="14" y="38" width="196" height="118" rx="59" fill="#000"/><g class="eye"><ellipse cx="52" cy="86" rx="17" ry="19" fill="#6BFF91"/><ellipse class="pup" cx="54" cy="86" rx="5" ry="14" fill="#000"/><rect class="lid" x="33" y="65" width="38" height="20" fill="#000"/></g><g class="eye"><ellipse cx="104" cy="86" rx="17" ry="19" fill="#6BFF91"/><ellipse class="pup" cx="106" cy="86" rx="5" ry="14" fill="#000"/><rect class="lid" x="85" y="65" width="38" height="20" fill="#000"/></g><g class="shut" fill="none" stroke="#6BFF91" stroke-width="5" stroke-linecap="round"><path d="M38 88q14 12 28 0M90 88q14 12 28 0"/></g><path d="M72 106h12l-6 7Z" fill="#FFAAC7" stroke="#FFAAC7" stroke-width="3" stroke-linejoin="round"/><path d="M78 115q-7 10-16 4M78 115q7 10 16 4" fill="none" stroke="#FFAAC7" stroke-width="3" stroke-linecap="round"/><g class="crumb"><circle cx="98" cy="126" r="6" fill="#FFAAC7"/><circle cx="88" cy="133" r="4" fill="#fff"/><circle cx="56" cy="128" r="4" fill="#DFD5CB"/><circle cx="66" cy="134" r="3" fill="#FFAAC7"/><circle cx="110" cy="118" r="3" fill="#fff"/></g><g class="zz" fill="#000" font-family="Inter Tight,sans-serif" font-weight="600"><text x="132" y="28" font-size="26">z</text><text x="150" y="10" font-size="34">z</text></g></svg></div>
-  <h2>Теперь твоя очередь</h2>
-  <div class="lead" style="max-width:30em"><p>Возьми одну фразу из сегодняшнего дня. Любую. “Я устала”, “автобус не пришёл”.</p><p>Прицепи к ней because. Потом and. Скажи вслух. Всё, у тебя смешанное предложение. Кот может спать спокойно.</p></div>
-  <a class="btn dark" href="#start"><svg class="ic " aria-hidden="true"><use href="#i-rotate-ccw"/></svg>Пройти ещё раз</a>
+  <h2>Кот спит. Дело закрыто</h2>
+  <a class="btn dark" href="#start"><svg class="ic " aria-hidden="true"><use href="#i-rotate-ccw"/></svg>Ещё раз</a>
 </div></section>
 
 
@@ -1035,230 +827,89 @@ if(!calm&&W.matchMedia('(hover:hover)').matches)D.addEventListener('pointermove'
     var x=Math.max(-8,Math.min(8,(e.clientX-r.left-r.width*.35)/60)),y=Math.max(-5,Math.min(5,(e.clientY-r.top-r.height*.5)/80));
     $$('.pup',c).forEach(function(p){p.style.translate=x+'px '+y+'px'})})},{passive:true});
 
-/* ---------- 16 sentences ---------- */
-var A=['Простое','Сложносочинённое','Сложноподчинённое','Смешанное'],B=['Сообщить','Спросить','Выплеснуть','Приказать'];
-var MX=[
-[['[s:The cat] [v:ate] my cake.','Кот съел мой торт.'],['[x:Did] [s:the cat] [v:eat] my cake?','Кот съел мой торт?'],['What a greedy cat [s:I] [v:have]!','Какой у меня жадный кот!'],['[v:Give] me back my cake.','Верни мне мой торт.']],
-[['[s:The cat] [v:ate] my cake, [g:and] [s:I] [v:ate] his fish.','Кот съел мой торт, а я съел его рыбу.'],['[x:Did] [s:the cat] [v:eat] the cake, [g:or] [x:did] [s:you] [v:eat] it?','Торт съел кот или его съел ты?'],['[s:I] [v:closed] the door, [g:but] [s:the cat] still [v:got] in!','Я закрыл дверь, но кот всё равно пролез!'],['[v:Hide] the cake, [g:and] [x:don\'t] [v:tell] the cat.','Спрячь торт и не говори коту.']],
-[['[s:The cat] [v:ate] my cake [g:because] [s:I] [v:left] it on the table.','Кот съел мой торт, потому что я оставил его на столе.'],['[x:Did] [s:the cat] [v:eat] the cake [g:while] [s:I] [x:was] [v:sleeping]?','Кот съел торт, пока я спал?'],['[s:I] [x:can\'t] [v:believe] [g:that] [s:he] [v:ate] the whole cake!','Не могу поверить, что он съел весь торт!'],['[x:Don\'t] [v:leave] food on the table [g:when] [s:the cat] [v:is] awake.','Не оставляй еду на столе, когда кот не спит.']],
-[['[s:The cat] [v:ate] my cake [g:because] [s:I] [v:left] it on the table, [g:and] now [s:he]\'[x:s] [v:sleeping].','Кот съел мой торт, потому что я оставил его на столе, и теперь он спит.'],['[x:Did] [s:he] [v:eat] the cake [g:because] [s:he] [v:was] hungry, [g:or] [v:was] [s:he] just bored?','Он съел торт, потому что был голодный, или ему просто было скучно?'],['[s:I] only [v:left] for a minute [g:because] [s:the phone] [v:rang], [g:and] [s:the whole cake] [v:was] gone!','Я вышел всего на минуту, потому что зазвонил телефон, и торта не стало!'],['[g:If] [s:he] [v:miaows], [v:stay] strong, [g:and] [x:don\'t] [v:open] the fridge.','Если он мяукает, держись и не открывай холодильник.']]
-];
-var mxa=0,mxb=0,mxc=['var(--lime)','var(--steel)','var(--pink)','var(--sand)'],mxm=['sly','wide','crumb','sleep'];
-function drawMx(){var r=MX[mxa][mxb];$('#mxEx').innerHTML=ex(r[0],r[1]);$('#mxOut').style.setProperty('--bg',mxc[mxa]);mood($('#mxOut'),mxm[mxb]);
-  if(G)G.from('#mxEx .ex',{y:34,rotation:mxb%2?2:-2,duration:.7,ease:'back.out(1.6)'})}
-pills($('#mxA'),A,function(i){mxa=i;drawMx()});pills($('#mxB'),B,function(i){mxb=i;drawMx()});drawMx();
+/* ---------- four voices ---------- */
+var MX=[['Сообщить.','[s:The cat] [v:ate] my cake.','Кот съел мой торт.','lime','sly'],['Спросить?','[x:Did] [s:the cat] [v:eat] my cake?','Кот съел мой торт?','steel','wide'],['Крикнуть!','What a greedy cat [s:I] [v:have]!','Какой у меня жадный кот!','pink','crumb'],['Приказать!','[v:Give] me back my cake.','Верни мне мой торт.','sand','sleep']],mt=0;
+function drawMx(i){var r=MX[i];$('#mxEx').innerHTML=ex(r[1],r[2]);$('#mxOut').style.setProperty('--bg','var(--'+r[3]+')');mood($('#mxOut'),r[4]);
+  if(G)G.from('#mxEx .ex',{y:34,rotation:i%2?2:-2,duration:.7,ease:'back.out(1.6)'})}
+var mb=pills($('#mxB'),MX.map(function(r){return r[0]}),function(i){mt=1;drawMx(i)});drawMx(0);
+if(!calm)seen($('#mxB'),function(){[1,2,3].forEach(function(i){setTimeout(function(){if(mt)return;press(mb,mb[i]);drawMx(i)},i*1900-600)})},1);
 
 /* ---------- telegram to sentence ---------- */
 var glue=$('#glue'),gt=false;
-function setGlue(o){glue.classList.toggle('on',o);$('#glueBtn').textContent=o?'Расклеить':'Склеить';$('.gcount',glue).textContent=o?'Было три. Стало одно, и какое.':'Три обрубка. Кассирша поймёт.'}
+function setGlue(o){glue.classList.toggle('on',o);$('#glueBtn').textContent=o?'Расклеить':'Склеить'}
 $('#glueBtn').onclick=function(){gt=true;setGlue(!glue.classList.contains('on'))};
 seen(glue,function(){setTimeout(function(){if(!gt)setGlue(true)},calm?0:1600)},.7);
 
-/* ---------- word order ---------- */
-var ord=0,OR=[[['a','s','The cat'],['v','v','ate'],['b','o','the fish.'],'Кот съел рыбу. Обычный вторник.','The cat ate the fish.'],[['b','s','The fish'],['v','v','ate'],['a','o','the cat.'],'Рыба съела кота. Слова те же. Вторник испорчен.','The fish ate the cat.']];
-function drawO(){var o=OR[ord];flipTo($('#orderLine'),o.slice(0,3),1100);$('#orderRu').textContent=o[3];$('#orderSay').innerHTML=sayB(o[4])}
-$('#orderLine').innerHTML='';drawO();$('#orderBtn').onclick=function(){ord=1-ord;drawO()};
-
-/* ---------- pinned scenes ---------- */
-$('#ticks').innerHTML=Array.apply(null,Array(60)).map(function(_,i){var a=i*6*Math.PI/180,r=i%15?212:200;return '<line x1="'+(300+Math.sin(a)*r)+'" y1="'+(300-Math.cos(a)*r)+'" x2="'+(300+Math.sin(a)*226)+'" y2="'+(300-Math.cos(a)*226)+'"/>'}).join('');
-var ANG=[0,120,240,-60];
-$$('.scene').forEach(function(sc){
-  var cards=$$('.stepc',sc),dots=$$('.dots i',sc),crs=$$('.cr',sc),ghost=$('.ghost',sc),hand=$('#hand',sc),ring=$('#ring',sc),last=-1;
-  function size(){sc.classList.toggle('livec',!calm&&W.innerHeight>=600);}
-  size();var lw=W.innerWidth;W.addEventListener('resize',function(){if(W.innerWidth!==lw){lw=W.innerWidth;size()}});
-  function run(){
-    if(!sc.classList.contains('livec'))return;
-    var r=sc.getBoundingClientRect(),len=r.height-W.innerHeight,p=Math.max(0,Math.min(1,-r.top/len)),n=cards.length;
-    if(r.top>W.innerHeight||r.bottom<0)return;
-    var i=Math.min(n-1,Math.floor(p*n));
-    if(hand){
-      var f=Math.max(0,Math.min(n-1,p*n-.5)),k=Math.floor(f),q=f-k;q=q*q*(3-2*q);
-      var ang=ANG[k]+((ANG[k+1]===undefined?ANG[k]:ANG[k+1])-ANG[k])*q;
-      hand.setAttribute('transform','rotate('+ang.toFixed(2)+' 300 300)');
-      ring.style.strokeDashoffset=1-Math.min(1,.06+p);
-    }
-    if(i===last)return;last=i;
-    cards.forEach(function(c,j){c.classList.toggle('on',j===i);c.inert=j!==i});dots.forEach(function(c,j){c.classList.toggle('on',j===i)});
-    crs.forEach(function(c){c.classList.toggle('on',c.dataset.on.split(' ').indexOf(String(i))>-1)});
-    if(ghost)ghost.textContent=i;
-  }
-  scenes.push(run);
-  W.addEventListener('resize',function(){if(!sc.classList.contains('livec'))cards.forEach(function(c){c.inert=false});last=-1;run()});
-});
-
-/* ---------- long simple sentence ---------- */
-var ST=[['[s:The cat] [v:ate] the cake.','Кот съел торт.'],['[s:The fat black cat] [v:ate] the cake.','Толстый чёрный кот съел торт.'],['[s:The fat black cat] [v:ate] the whole chocolate cake.','Толстый чёрный кот съел целый шоколадный торт.'],['[s:The fat black cat] [v:ate] the whole chocolate cake on the kitchen table.','Толстый чёрный кот съел целый шоколадный торт на кухонном столе.'],['[s:The fat black cat] [v:ate] the whole chocolate cake on the kitchen table in five minutes.','Толстый чёрный кот съел целый шоколадный торт на кухонном столе за пять минут.'],['[s:The fat black cat] [v:ate] the whole chocolate cake on the kitchen table in five minutes without any shame.','Толстый чёрный кот съел целый шоколадный торт на кухонном столе за пять минут без всякого стыда. (И всё ещё простое.)']];
-function drawS(){var r=ST[+$('#stR').value];$('#stEx').innerHTML=ex(r[0],r[1]);$('#stN').textContent=plain(r[0]).split(' ').length}
-$('#stR').oninput=drawS;drawS();
-
-/* ---------- subordinators ---------- */
-var SB=[
-['because','The cat ate the cake','he was hungry','Кот съел торт, потому что был голодный.','Причина. Отвечает на “почему”.'],
-['when','The cat ran away','I came home','Кот убежал, когда я пришёл домой.','Момент. Отвечает на “когда”.'],
-['while','The cat ate the cake','I was sleeping','Кот съел торт, пока я спал.','Фон. Одно тянется, другое случилось.'],
-['although','The cat ate the cake','he was full','Кот съел торт, хотя был сыт.','Хотя. Всё шло к одному, вышло другое.'],
-['before','The cat ate the cake','I got home','Кот съел торт до того, как я пришёл домой.','Раньше. Алиби у меня есть.'],
-['after','The cat fell asleep','he ate the cake','Кот уснул, после того как съел торт.','Позже. Сытый и довольный.'],
-['if','I will be angry','he does it again','Я разозлюсь, если он сделает это ещё раз.','Условие. Про него дальше целый раздел.'],
-['that','I think','the cat is lying','Я думаю, что кот врёт.','Что. С места не двигается: половинки тут не меняют. Зато само that можно выбросить, и никто не заметит.',1],
-['who','I know','ate the cake','Я знаю, кто съел торт.','Кто. Он тут сразу и клей, и хозяин. Тоже сидит на месте.',1]
-],si=0,sw=false;
-function drawSw(){
-  var r=SB[si],g='<span class="g">'+(sw?r[0][0].toUpperCase()+r[0].slice(1):r[0])+'</span> '+r[2],m=sw&&!/^I /.test(r[1])?r[1][0].toLowerCase()+r[1].slice(1):r[1];
-  flipTo($('#swap'),sw?[['d','dp',g],['c','cm',','],['m','mn',m+'.']]:[['m','mn',m],['d','dp',g+'.']],1000);
-  $('#subRu').textContent=r[3];$('#subNote').textContent=r[5]?r[4]:r[4]+(sw?' Розовая вышла вперёд, и появилась запятая.':' Главная впереди, запятой нет.');
-  $('#subSay').innerHTML=sayB(sw?r[0][0].toUpperCase()+r[0].slice(1)+' '+r[2]+', '+m+'.':r[1]+' '+r[0]+' '+r[2]+'.');
-  $('#swapBtn').style.display=r[5]?'none':'';
-}
-var sbp=pills($('#subP'),SB.map(function(r){return r[0]}),function(i){si=i;sw=false;$('#swap').innerHTML='';drawSw()});sbp.forEach(function(b){b.lang='en'});
-$('#swapBtn').onclick=function(){sw=!sw;drawSw()};drawSw();
-
-/* ---------- chat ---------- */
-var CH=[[0,'Want some cake?','<i class="hid">Do you</i> want some cake?','Хочешь торта?'],[1,'Sure!','Sure, <i class="hid">I want some</i>!','Конечно!'],[0,'Sorry, gone.','Sorry, <i class="hid">it is</i> gone.','Прости, его больше нет.'],[1,'Who?','Who <i class="hid">ate it</i>?','Кто?'],[0,'The cat.','The cat <i class="hid">ate it</i>.','Кот.'],[1,'Seen him?','<i class="hid">Have you</i> seen him?','Видел его?'],[0,'Under the sofa.','<i class="hid">He is</i> under the sofa.','Под диваном.'],[1,'Coming!','<i class="hid">I am</i> coming!','Иду!']];
-$('#chatBox').innerHTML=CH.map(function(c){return '<button type="button" class="bub'+(c[0]?' me':'')+'" aria-expanded="false"><span class="short">'+c[1]+'</span><span class="add">'+c[2]+'</span><span class="r" lang="ru">'+c[3]+'</span></button>'}).join('');
-$$('.hid').forEach(function(n){n.style.fontStyle='normal'});
-$$('.bub').forEach(function(b){b.onclick=function(){var o=b.classList.toggle('full');b.setAttribute('aria-expanded',o)}});
+/* ---------- capsules ---------- */
+var BL=[['The cat ate my cake.','Кот съел мой торт.'],['The cat ate my cake, and I ate his fish.','Кот съел мой торт, а я съел его рыбу.'],['The cat ate my cake because it was on the table.','Кот съел мой торт, потому что он лежал на столе.'],['The cat ate my cake because it was on the table, and I ate his fish.','Кот съел мой торт, потому что он лежал на столе, а я съел его рыбу.']],bt=$$('#bT .kt'),bk=0;
+function drawB(i){press(bt,bt[i]);$$('#stk .cr').forEach(function(c){c.classList.toggle('on',c.dataset.on.split(' ').indexOf(String(i))>-1)});$('#bRu').innerHTML=sayB(BL[i][0])+'<p>'+BL[i][1]+'</p>'}
+bt.forEach(function(b,i){b.onclick=function(){bk=1;drawB(i)}});drawB(calm?3:0);
+if(!calm)seen($('#bT'),function(){[1,2,3].forEach(function(i){setTimeout(function(){if(!bk)drawB(i)},i*1900-600)})},.5);
 
 /* ---------- do / does / did ---------- */
-var RV=['wants','want','wanted','ate','is','can'],rv=0,rm=0;
+var RV=['wants','ate','can'],rv=0,rm=0;
 var RB={
 wants:[[['s','s','The cat'],['v','v','want'],['e','e','s'],['o','','cake.']],[['x','x','Doe'],['e','e','s'],['s','s','the cat'],['v','v','want'],['o','','cake?']],[['s','s','The cat'],['x','x','doe'],['e','e','s'],['n','x','n\'t'],['v','v','want'],['o','','cake.']],['Кот хочет торт.','Кот хочет торт?','Кот не хочет торт.'],['Кот один, он. Глагол носит -s.','Does забрал -s себе. Глагол остался голый: want.','Отрицание работает так же. Does с -s, глагол без.']],
-want:[[['s','s','The cats'],['v','v','want'],['o','','cake.']],[['x','x','Do'],['s','s','the cats'],['v','v','want'],['o','','cake?']],[['s','s','The cats'],['x','x','do'],['n','x','n\'t'],['v','v','want'],['o','','cake.']],['Коты хотят торт.','Коты хотят торт?','Коты не хотят торт.'],['Котов много, окончания у глагола нет.','Красть нечего. Do просто встаёт вперёд.','Do, not и глагол. Скучно и надёжно.']],
-wanted:[[['s','s','The cat'],['v','v','want'],['e','e','ed'],['o','','cake.']],[['x','x','Di'],['e','e','d'],['s','s','the cat'],['v','v','want'],['o','','cake?']],[['s','s','The cat'],['x','x','di'],['e','e','d'],['n','x','n\'t'],['v','v','want'],['o','','cake.']],['Кот хотел торт.','Кот хотел торт?','Кот не хотел торт.'],['Прошлое сидит в окончании -ed.','Did унёс прошлое с собой. Want снова как в словаре.','Didn\'t уже в прошлом. Второй раз туда ехать не надо.']],
 ate:[[['s','s','The cat'],['v','v','ate'],['o','','cake.']],[['x','x','Did'],['s','s','the cat'],['v2','v','eat'],['o','','cake?']],[['s','s','The cat'],['x','x','did'],['n','x','n\'t'],['v2','v','eat'],['o','','cake.']],['Кот ел торт.','Кот ел торт?','Кот не ел торт.'],['Ate неправильный. Прошлое у него внутри.','Did забрал прошлое, и ate вернулся в eat. Did he ate не бывает.','Didn\'t eat. Ate после didn\'t это самая популярная ошибка на районе.']],
-is:[[['s','s','The cat'],['x','v','is'],['o','','hungry.']],[['x','v','Is'],['s','s','the cat'],['o','','hungry?']],[['s','s','The cat'],['x','v','is'],['n','x','n\'t'],['o','','hungry.']],['Кот голодный.','Кот голодный?','Кот не голодный.'],['Is сам себе помощник.','Is просто меняется местами с котом. Do не зовём.','Not цепляется прямо к is.']],
 can:[[['s','s','The cat'],['x','x','can'],['v','v','open'],['o','','the fridge.']],[['x','x','Can'],['s','s','the cat'],['v','v','open'],['o','','the fridge?']],[['s','s','The cat'],['x','x','can'],['n','x','\'t'],['v','v','open'],['o','','the fridge.']],['Кот умеет открывать холодильник.','Кот умеет открывать холодильник?','Кот не умеет открывать холодильник.'],['Can уже помощник. Плохие новости для холодильника.','Can выбегает вперёд сам.','Can и not срослись. Холодильник спасён.']]};
 function drawR(){
   var r=RB[RV[rv]],t=r[rm];flipTo($('#robLine'),t,1000);$('#robRu').innerHTML='';
   var txt=t.reduce(function(a,x,i){return a+(i&&(x[0]!=='e'&&x[0]!=='n')?' ':'')+x[2]},'');
-  $('#robRu').innerHTML='<span style="display:flex;gap:12px;align-items:center">'+sayB(txt)+'<span>'+r[3][rm]+'</span></span>';$('#robWhy').textContent=r[4][rm];
+  $('#robRu').innerHTML='<span style="display:flex;gap:12px;align-items:center">'+sayB(txt)+'<span>'+r[3][rm]+'</span></span>';
 }
 pills($('#robV'),RV,function(i){rv=i;$('#robLine').innerHTML='';drawR()});
-var rmb=pills($('#robM'),['Утверждение','Вопрос','Отрицание'],function(i){rm=i;rt=true;drawR()}),rt=false;drawR();
+var rmb=pills($('#robM'),['Да','Вопрос','Нет'],function(i){rm=i;rt=true;drawR()}),rt=false;drawR();
 seen($('#robLine'),function(){if(!calm)setTimeout(function(){if(!rt&&rv===0)rmb[1].click()},1500)},1);
 
-/* ---------- polite slider ---------- */
-var PL=[['Cake!','Торт!','wide','Так просят кот и дети до трёх лет.'],['[v:Give] me the cake.','Дай мне торт.','wide','Приказ. Правильный и ледяной.'],['[v:Give] me the cake, please.','Дай мне торт, пожалуйста.','sly','Please есть. Приказ никуда не делся.'],['[x:Can] [s:you] [v:give] me the cake, please?','Можешь дать мне торт, пожалуйста?','sly','Теперь это вопрос. Среди своих отлично.'],['[x:Could] [s:you] [v:give] me the cake, please?','Не могли бы вы дать мне торт?','crumb','Золотая середина. Кафе, работа, отель. Запомни эту.'],['[x:Would] [s:you] [v:mind] giving me the cake?','Вы не против передать мне торт?','sleep','Максимум. Буквально “вам не трудно?”. И да, ответ “No” тут значит “держите”.']];
-function drawP(){var r=PL[+$('#polR').value];$('#polEx').innerHTML=ex(r[0],r[1]);mood($('#polCat'),r[2]);$('#polNote').textContent=r[3]}
-$('#polR').oninput=drawP;drawP();
-
-/* ---------- flip cards ---------- */
-$$('.fc').forEach(function(c){
-  var f=$('.fa',c),b=$('.fb',c);
-  c.addEventListener('click',function(e){if(e.target.closest('.say'))return;var o=c.classList.toggle('on');b.inert=!o;f.inert=o});
-});
-
-/* ---------- detective ---------- */
-var DT=[['I know that he is lying.',['две','да','одна','Сложноподчинённое'],[0,1]],['He ate, and I cried.',['две','нет','две','Сложносочинённое']],['My old cat slept all day on the sofa.',['одна','нет','одна','Простое']],['When he sleeps, I eat, and nobody sees it.',['три','да','две','Смешанное']]],dTm=[];
-var dq=$$('#detQ li'),dbs=[];
-DT.forEach(function(d){var b=D.createElement('button');b.type='button';b.className='pk opt';b.setAttribute('aria-pressed','false');b.style.justifyContent='flex-start';b.textContent=d[0];b.onclick=function(){
-  press(dbs,b);dTm.forEach(clearTimeout);dTm=[];dq.forEach(function(l){l.classList.remove('on')});
-  dq.forEach(function(l,i){dTm.push(setTimeout(function(){$('b',l).textContent=d[1][i];l.classList.add('on')},calm?0:250+i*620))});
-};dbs.push(b);$('#detS').appendChild(b)});
-seen($('#detQ'),function(){if(!dTm.length)dbs[0].click()},.6);
-
 /* ---------- quiz ---------- */
-var TP=['Простое','Сложносочинённое','Сложноподчинённое','Смешанное'];
 var QZ=[
-{t:'c',q:'Какое это предложение?',s:'I was tired, but I fed the cat.',o:TP,a:1,e:'[s:I] [v:was] tired, [g:but] [s:I] [v:fed] the cat.',r:'Я устал, но покормил кота.',w:'Две пары: I was и I fed. Обе проживут сами. Между ними but, значит, равные. Сложносочинённое.'},
-{t:'b',q:'Собери вопрос “Кот съел мой торт?”',p:['ate','my cake?','the cat','Did','eat'],a:['Did','the cat','eat','my cake?'],e:'[x:Did] [s:the cat] [v:eat] my cake?',r:'Кот съел мой торт?',w:'Did забрал прошлое себе. Глаголу осталось eat. А ate был подставной.'},
-{t:'g',q:'Где нужна запятая? Нажми на место',p:['When','I','came','home','the','cat','was','asleep.'],a:3,e:'[g:When] [s:I] [v:came] home, [s:the cat] [v:was] asleep.',r:'Когда я пришёл домой, кот спал.',w:'Зависимая половина стоит впереди. Кончилась она на home, там и запятая.'},
-{t:'w',q:'Одно слово тут лишнее. Найди',p:['If','I','will','see','the','cat,','I','will','call','you.'],a:2,e:'[g:If] [s:I] [v:see] the cat, [s:I] [x:will] [v:call] you.',r:'Если я увижу кота, я тебе позвоню.',w:'После if никакого will. Он живёт во второй половине.'},
-{t:'i',q:'Поставь глагол want',s:'Does the cat ... cake?',a:['want'],h:'want, wants или wanted?',e:'[x:Doe][e:s] [s:the cat] [v:want] cake?',r:'Кот хочет торт?',w:'Окончание -s уже сидит в does. Второе такое же не нужно.'},
-{t:'m',q:'Соедини клей и смысл',p:[['because','потому что'],['although','хотя'],['so','поэтому'],['while','пока']],o:[2,0,3,1],e:'[s:He] [v:slept] [g:because] [s:he] [v:was] full.',r:'Он спал, потому что был сыт.',w:'Because показывает назад, на причину. So показывает вперёд, на последствия. Не перепутай, кто виноват.'},
-{t:'c',en:1,q:'Где всё правильно?',o:['What a beautiful eyes!','What beautiful eyes!','How beautiful eyes!'],a:1,e:'What beautiful eyes!',r:'Какие красивые глаза!',w:'Глаза это предмет, берём what. Их два, поэтому артикля a нет.'},
-{t:'s',q:'Кто проживёт без хозяина? Отметь все чёрные капсулы',o:['the cat is asleep','because he was hungry','I love cake','if you open the door'],a:[0,2],e:'[s:I] [v:love] cake.',r:'Я люблю торт.',w:'Because и if делают капсулу розовой. Скажешь такую одну, и все будут ждать продолжения.'},
-{t:'i',q:'Сделай отрицание целиком',s:'The cat ate the fish.',a:['the cat didn\'t eat the fish','the cat did not eat the fish'],h:'The cat ...',e:'[s:The cat] [x:didn\'t] [v:eat] the fish.',r:'Кот не ел рыбу.',w:'Didn\'t в прошлом, eat как в словаре.'},
-{t:'c',q:'Что тут происходит?',s:'If I had known, I would have hidden the cake.',o:['Так бывает всегда','Так, скорее всего, будет','Мечтаю, чтобы сейчас было по-другому','Поздно. Всё уже случилось'],a:3,e:'[g:If] [s:I] [x:had] [v:known], [s:I] [x:would have] [v:hidden] the cake.',r:'Если бы я знал, я бы спрятал торт.',w:'Had и would have: третье условное. Торта нет, остались выводы.'}
-],qi=0,qr=[],qz=$('#qz');
-function norm(s){return s.toLowerCase().replace(/[’‘`]/g,"'").replace(/[.?!,]/g,'').replace(/\s+/g,' ').trim()}
+{q:'Чем склеишь?',s:'I was tired, ... I fed the cat.',o:['but','because'],a:0,e:'[s:I] [v:was] tired, [g:but] [s:I] [v:fed] the cat.',r:'Я устал, но покормил кота.'},
+{q:'Как спросить?',o:['Did he ate it?','Did he eat it?'],a:1,e:'[x:Did] [s:he] [v:eat] it?',r:'Он это съел?'},
+{q:'Кто не может один?',o:['because he was hungry','the cat is asleep'],a:0,e:'[s:The cat] [v:ate] [g:because] [s:he] [v:was] hungry.',r:'Кот поел, потому что был голодный.'}],qi=0,qr=[],qz=$('#qz');
 function qbar(){return '<div class="qbar" aria-hidden="true">'+QZ.map(function(_,i){return '<i class="'+(qr[i]===undefined?(i===qi?'c':''):qr[i]?'r':'w')+'"></i>'}).join('')+'</div>'}
 function drawQ(){
-  var q=QZ[qi],h=qbar()+'<p class="qh">'+(qi+1)+'. '+q.q+'</p>';
-  if(q.s)h+='<p class="qs" lang="en">'+q.s+'</p>';
-  if(q.t==='c'||q.t==='s')h+='<div class="opts o2"'+(q.en||q.t==='s'?' lang="en"':'')+'>'+q.o.map(function(o){return '<button type="button" class="opt">'+o+'</button>'}).join('')+'</div>';
-  if(q.t==='b')h+='<div class="slots" lang="en"></div><div class="row bank" lang="en">'+q.p.map(function(o,i){return '<button type="button" class="tile" data-i="'+i+'">'+o+'</button>'}).join('')+'</div>';
-  if(q.t==='g')h+='<p class="qs" lang="en">'+q.p.map(function(o,i){return o+(i<q.p.length-1?' <button type="button" class="gap" aria-label="Запятая после '+o+'"></button> ':'')}).join('')+'</p>';
-  if(q.t==='w')h+='<p class="qs" lang="en">'+q.p.map(function(o){return '<button type="button" class="w1">'+o+'</button>'}).join(' ')+'</p>';
-  if(q.t==='i')h+='<form class="opts"><input class="qi" lang="en" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Ответ" placeholder="'+q.h+'"><div class="row"><button class="btn dark" type="submit">Проверить</button></div></form>';
-  if(q.t==='s')h+='<div class="row"><button class="btn dark chk" type="button">Проверить</button></div>';
-  if(q.t==='m')h+='<div class="mt"><div lang="en">'+q.p.map(function(p,i){return '<button type="button" class="tile l" data-i="'+i+'">'+p[0]+'</button>'}).join('')+'</div><div>'+q.o.map(function(i){return '<button type="button" class="tile rr" data-i="'+i+'">'+q.p[i][1]+'</button>'}).join('')+'</div></div>';
-  qz.innerHTML=h+'<div class="qout"></div>';
-  if(G)G.from('#qz .qh,#qz .qs,#qz .opt,#qz .tile,#qz .slots',{y:22,duration:.55,stagger:.035,ease:'power3.out',clearProps:'transform'});
-  var done=false;
-  function fin(ok){
-    if(done)return;done=true;qr[qi]=ok;
-    $$('button,input',qz).forEach(function(b){b.disabled=true});
-    $('.qbar',qz).outerHTML=qbar();
-    $('.qout',qz).innerHTML='<div class="qe"><p class="st">'+(ok?['Точно.','Верно.','Да. Чисто.'][qi%3]:['Мимо. Бывает.','Почти.','Кот смеётся.'][qi%3])+'</p><p>'+q.w+'</p>'+ex(q.e,q.r)+'<div class="row"><button type="button" class="btn dark nx">'+(qi<9?'Дальше':'Приговор')+ic('arrow-right')+'</button></div></div>';
-    if(G)G.from('#qz .qe',{y:40,duration:.6,ease:'back.out(1.4)'});
-    $('.nx',qz).onclick=function(){qi++;qi<QZ.length?drawQ():endQ();var t=$('#qz').getBoundingClientRect().top;if(t<60)W.scrollBy({top:t-90,behavior:calm?'auto':'smooth'})};
-  }
-  if(q.t==='c')$$('.opt',qz).forEach(function(b,i,l){b.onclick=function(){l[q.a].classList.add('r');if(i!==q.a)b.classList.add('w');fin(i===q.a)}});
-  if(q.t==='s'){var set={};$$('.opt',qz).forEach(function(b,i){b.classList.add('pk');b.style.borderRadius='18px';b.style.justifyContent='flex-start';b.setAttribute('aria-pressed','false');b.onclick=function(){set[i]=!set[i];b.setAttribute('aria-pressed',!!set[i])}});
-    $('.chk',qz).onclick=function(){var ok=true;$$('.opt',qz).forEach(function(b,i){var y=q.a.indexOf(i)>-1;if(y!==!!set[i])ok=false;b.classList.add(y?'r':'w')});fin(ok)}}
-  if(q.t==='b'){var sl=$('.slots',qz),got=[];$$('.tile',qz).forEach(function(b){b.onclick=function(){
-      if(got.indexOf(b)>-1)return;got.push(b);b.classList.add('gone');var c=b.cloneNode(true);c.classList.remove('gone');sl.appendChild(c);
-      c.onclick=function(){if(done)return;got.splice(got.indexOf(b),1);b.classList.remove('gone');c.remove()};
-      if(got.length===q.a.length){var ok=got.every(function(x,i){return x.textContent===q.a[i]});$$('.tile',sl).forEach(function(x,i){x.classList.add(x.textContent===q.a[i]?'r':'w')});fin(ok)}}})}
-  if(q.t==='g')$$('.gap',qz).forEach(function(b,i,l){b.onclick=function(){l[q.a].textContent=',';l[q.a].style.background='var(--green)';if(i!==q.a){b.textContent='×';b.style.background='var(--pink)'}fin(i===q.a)}});
-  if(q.t==='w')$$('.w1',qz).forEach(function(b,i,l){b.onclick=function(){l[q.a].classList.add('r');if(i!==q.a)b.classList.add('w');fin(i===q.a)}});
-  if(q.t==='i')$('form',qz).onsubmit=function(e){e.preventDefault();var v=$('.qi',qz).value;if(!v.trim()){$('.qi',qz).focus();return}fin(q.a.indexOf(norm(v))>-1)};
-  if(q.t==='m'){var pick=null,left=q.p.length,bad=0;$$('.l',qz).forEach(function(b){b.onclick=function(){if(b.disabled)return;$$('.l',qz).forEach(function(x){x.classList.remove('sel')});b.classList.add('sel');pick=b}});
-    $$('.rr',qz).forEach(function(b){b.onclick=function(){if(!pick)return;if(pick.dataset.i===b.dataset.i){[pick,b].forEach(function(x){x.classList.remove('sel');x.classList.add('r');x.disabled=true});pick=null;if(!--left)fin(!bad)}else{bad++;b.classList.add('w');setTimeout(function(){b.classList.remove('w')},500)}}})}
+  var q=QZ[qi],done=0;
+  qz.innerHTML=qbar()+(q.s?'<p class="qh">'+q.q+'</p><p class="qs" lang="en">'+q.s+'</p>':'<p class="qs">'+q.q+'</p>')+'<div class="opts o2" lang="en">'+q.o.map(function(o){return '<button type="button" class="opt">'+o+'</button>'}).join('')+'</div><div class="qout"></div>';
+  if(G)G.from('#qz .qh,#qz .qs,#qz .opt',{y:22,duration:.55,stagger:.06,ease:'power3.out',clearProps:'transform'});
+  $$('.opt',qz).forEach(function(b,i,l){b.onclick=function(){
+    if(done)return;done=1;qr[qi]=i===q.a;l[q.a].classList.add('r');if(i!==q.a)b.classList.add('w');l.forEach(function(x){x.disabled=true});
+    $('.qbar',qz).outerHTML=qbar();$('.qout',qz).innerHTML=ex(q.e,q.r)+'<button type="button" class="btn dark nx">'+(qi<QZ.length-1?'Дальше':'Приговор')+ic('arrow-right')+'</button>';
+    if(G)G.from('#qz .qout>*',{y:30,duration:.5,stagger:.08,ease:'back.out(1.4)',clearProps:'transform'});
+    $('.nx',qz).onclick=function(){qi++;qi<QZ.length?drawQ():endQ()}}});
 }
 function endQ(){
-  var n=qr.filter(Boolean).length,m=n>8?['Дело раскрыто','Кот сознался сам. Тебе бы в прокуратуру.','sleep']:n>5?['Улики почти собраны','Кот нервничает. Пара ответов хромает, но направление верное.','sly']:['Кот на свободе','Ничего страшного. Он доел торт и ждёт второго захода.','crumb'];
-  qz.innerHTML=qbar()+'<div class="qend"><div>'+$('.hcat').innerHTML+'</div><div><h3>'+n+' из 10</h3><p class="qh" style="margin:14px 0 8px">'+m[0]+'</p><p>'+m[1]+'</p><div class="row"><button type="button" class="btn dark">'+ic('rotate-ccw')+'Ещё раз</button></div></div></div>';
-  mood($('.qend',qz),m[2]);$('.btn',qz).onclick=function(){qi=0;qr=[];drawQ()};
+  var n=qr.filter(Boolean).length,next=$('#ad')?'#ad':'#bye';
+  qz.innerHTML=qbar()+'<div class="qend"><div class="qcat">'+$('.hcat').innerHTML+'</div><div><h3>'+n+' из '+QZ.length+'. '+(n===QZ.length?'Кот сознался':n?'Кот нервничает':'Кот на свободе')+'</h3><div class="row"><a class="btn dark" href="'+next+'">Дальше'+ic('arrow-down')+'</a><button type="button" class="btn">'+ic('rotate-ccw')+'Ещё раз</button></div></div></div>';
+  mood($('.qend',qz),n===QZ.length?'sleep':n?'sly':'crumb');$('button',qz).onclick=function(){qi=0;qr=[];drawQ()};
 }
 drawQ();
 
 /* ---------- ad ---------- */
 if($('#ad')){
-  seen($('#ad'),function(){var n=Math.max(1,Math.round((Date.now()-T0)/6e4)),w=n%10===1&&n%100!==11?'минута':n%10>1&&n%10<5&&(n%100<10||n%100>20)?'минуты':'минут';$('[data-mins]').textContent=n<3?'пара минут':n+' '+w},.05);
   var HT=[[['','Would you like a room with a view, or do you prefer a quiet one?','Ресепшен: вам номер с видом или тихий?'],['me','Yes.','Ты'],['','Er... Which one?','Ресепшен: э... какой из двух?'],['bot','A quiet room, please.','Телефон, голосом робота. Ключ отдают телефону']],
   [['','Would you like a room with a view, or do you prefer a quiet one?','Ресепшен: вам номер с видом или тихий?'],['me','A quiet one, please. I can\'t sleep when it\'s noisy.','Ты: тихий, пожалуйста. Не могу спать, когда шумно'],['','Of course! Here is your key.','Ресепшен: конечно! Вот ваш ключ'],['me','Thank you!','Ты. Ключ, кстати, в руках у тебя']]];
   var hb=$$('[data-h]');function drawH(i){press(hb,hb[i]);$('.hmsg').innerHTML=HT[i].map(function(m,j){return '<div class="hm '+m[0]+'" style="--d:'+j*.75+'s"><p>'+m[1]+'</p><small lang="ru">'+m[2]+'</small></div>'}).join('')}
-  hb.forEach(function(b,i){b.onclick=function(){drawH(i)}});drawH(0);seen($('#hotel'),function(){drawH(0)},.4);
+  hb.forEach(function(b,i){b.onclick=function(){drawH(i)}});drawH(0);var ht=0;hb.forEach(function(b){b.addEventListener('click',function(){ht=1})});seen($('#hotel'),function(){if(ht)return;drawH(0);if(!calm)setTimeout(function(){if(!ht)drawH(1)},5600)},.4);
 
-  var DY=[['Пн','45-60 минут','10 минут повторяешь слова. 25-30 минут проходишь тему. 10-15 минут слушаешь английский. Понедельник прошёл.'],['Вт','45-60 минут','Новая тема из списка и 15 слов. Порядок тот же, думать не надо.'],['Ср','45-60 минут','Середина недели. Бросать уже жалко.'],['Чт','45-60 минут','Опять 15 слов. Старые пока помнятся, приятно.'],['Пт','45-60 минут','Последний рабочий день. Английский тоже так считает.'],['Сб','День практики','Говоришь вслух, пишешь короткий текст, разыгрываешь ситуацию с Gemini. Рот открывать обязательно.'],['Вс','Отдых','Серьёзно, он записан в плане. Можно мультфильм на английском.']],db=[];
-  DY.forEach(function(d,i){var b=D.createElement('button');b.type='button';b.className='day';b.textContent=d[0];b.setAttribute('aria-pressed',!i);b.onclick=function(){press(db,b);$('#dayo').innerHTML='<b>'+d[1]+'</b>'+d[2]};db.push(b);$('#days').appendChild(b)});db[0].click();
-
-  var ES=[['I agree. Children learn fast. They are not shy. They play all day. It is good for languages.','Я согласен. Дети учатся быстро. Они не стесняются. Они играют весь день. Это полезно для языков.','Пять предложений, все простые. Ошибок ноль. Экзаменатору нечего похвалить.'],['I agree [g:because] children learn fast, [g:and] [g:since] they are not shy, they practise [g:whenever] they play.','Я согласен, потому что дети учатся быстро, а раз они не стесняются, то практикуются всякий раз, когда играют.','Мысль та же. Предложение одно: две чёрные капсулы, три розовые. Тип называется смешанное, мы его собирали час назад. Ну, или пять минут назад.']],eb=$$('[data-e]'),et=false;
-  function drawE(i){press(eb,eb[i]);var k=0;$('.etx').innerHTML=mk(ES[i][0].replace(/\[g:(\w+)\]/g,'[g:$1]')).split(/ (?![^<]*>)/).map(function(w){return '<span class="w0" style="--d:'+(k++*.04)+'s">'+w+'</span>'}).join(' ');$('.eru').textContent=ES[i][1];$('#eNote').textContent=ES[i][2]}
+  var ES=[['I agree. Children learn fast. They are not shy.','Я согласен. Дети учатся быстро. Они не стесняются.'],['I agree [g:because] children learn fast, [g:and] [g:since] they are not shy, they practise [g:whenever] they play.','Я согласен, потому что дети учатся быстро, а раз они не стесняются, то практикуются всякий раз, когда играют.']],eb=$$('[data-e]'),et=false;
+  function drawE(i){press(eb,eb[i]);var k=0;$('.etx').innerHTML=mk(ES[i][0].replace(/\[g:(\w+)\]/g,'[g:$1]')).split(/ (?![^<]*>)/).map(function(w){return '<span class="w0" style="--d:'+(k++*.04)+'s">'+w+'</span>'}).join(' ');$('.eru').textContent=ES[i][1]}
   eb.forEach(function(b,i){b.onclick=function(){et=true;drawE(i)}});drawE(0);seen($('#essay'),function(){if(!calm)setTimeout(function(){if(!et)drawE(1)},3200)},.5);
 
-  var LB=[[['travel','путешествовать'],['work abroad','работать за границей'],['pass IELTS','сдать IELTS'],['speak for myself','говорить за себя']],[['I have no time','у меня нет времени'],['I have two children','у меня двое детей'],['I am shy','я стесняюсь'],['I get tired','я устаю']],[['today','сегодня'],['tonight','сегодня вечером'],['with five minutes','с пяти минут'],['with lesson one','с первого урока']]],li=[0,0,0];
-  function drawL(){
-    var b=function(i){return '<button type="button" data-l="'+i+'">'+LB[i][li[i]][0]+'</button>'};
-    $('#lib').innerHTML='<span class="s">I</span><span class="v">want to</span>'+'<span class="nb">'+b(0)+',</span><span class="g">but</span>'+'<span class="nb">'+b(1)+',</span><span class="g">so</span><span><span class="s">I</span><span class="x">\'ll</span></span><span class="v">start</span>'+'<span class="nb">'+b(2)+'.</span>';
-    $('#libRu').textContent='Я хочу '+LB[0][li[0]][1]+', но '+LB[1][li[1]][1]+', поэтому начну '+LB[2][li[2]][1]+'.';
-    $('#libSay').innerHTML=sayB('I want to '+LB[0][li[0]][0]+', but '+LB[1][li[1]][0]+', so I\'ll start '+LB[2][li[2]][0]+'.');
-    $$('#lib button').forEach(function(x){x.onclick=function(){var i=+x.dataset.l;li[i]=(li[i]+1)%LB[i].length;drawL();var n=$('#lib [data-l="'+i+'"]');n.focus({preventScroll:true});if(G)G.from(n,{rotationX:-80,y:-16,duration:.6,ease:'back.out(1.8)'})}});
-  }
-  drawL();
 }
 
 /* ---------- scroll motion ---------- */
 function motion(){
   G.registerPlugin(W.ScrollTrigger);W.ScrollTrigger.config({ignoreMobileResize:true});
   var st=function(t,s){return {trigger:t,start:s||'top 88%',once:true}};
-  $$('.bc').forEach(function(c,i){G.from(c,{y:140+i%3*50,rotation:i%2?5:-5,duration:1.15,ease:'expo.out',scrollTrigger:st(c,'top 100%')})});
-  $$('main h2').forEach(function(h){
+  G.from('.bc',{y:140,rotation:function(i){return i%2?5:-5},duration:1.1,stagger:.08,ease:'expo.out',clearProps:'transform',scrollTrigger:st('.bento','top 100%')});
+  $$('main h2,.sub>h3').forEach(function(h){
     if(W.SplitText&&!h.closest('.fin')){var s=new W.SplitText(h,{type:'words',wordDelimiter:' '});G.from(s.words,{yPercent:70,rotation:5,opacity:0,duration:1,stagger:.06,ease:'expo.out',scrollTrigger:st(h),onComplete:function(){s.revert()}})}
   });
-  $$('.lane').forEach(function(l){G.from($$('.drop',l),{y:-70,rotation:-12,opacity:0,duration:.9,stagger:.18,delay:.25,ease:'back.out(1.7)',scrollTrigger:st(l,'top 72%')})});
-  $$('.cards,.flips,.shop,.sumup,.exs').forEach(function(b){G.from(b.children,{y:80,rotation:function(i){return i%2?2.5:-2.5},duration:1,stagger:.08,ease:'expo.out',clearProps:'transform',scrollTrigger:st(b)})});
-  $$('.tbl tbody tr').forEach(function(r){G.from(r.children,{x:-60,opacity:0,duration:.8,stagger:.12,ease:'expo.out',clearProps:'transform',scrollTrigger:st(r,'top 86%')})});
-  G.from('.bub',{y:30,scale:.85,opacity:0,duration:.6,stagger:.22,ease:'back.out(1.6)',clearProps:'transform,opacity',scrollTrigger:st('#chatBox','top 75%')});
+  $$('.kts,.shop,.route').forEach(function(b){G.from(b.children,{y:80,rotation:function(i){return i%2?2.5:-2.5},duration:1,stagger:.08,ease:'expo.out',clearProps:'transform',scrollTrigger:st(b)})});
   $$('.stair span').forEach(function(s,i){G.from(s,{xPercent:i%2?60:-60,ease:'none',scrollTrigger:{trigger:'.stair',start:'top 100%',end:'top 30%',scrub:.6}})});
   if($('#lad'))G.from('.steps6>div',{scaleX:W.innerWidth<1080?.1:1,scaleY:W.innerWidth<1080?1:.05,duration:1.1,stagger:.13,ease:'expo.out',clearProps:'transform',scrollTrigger:st('#lad','top 78%')});
   $$('[data-count]').forEach(function(n){var e=+n.dataset.count,o={v:0};G.to(o,{v:e,duration:1.6,ease:'power3.out',scrollTrigger:st(n,'top 90%'),onStart:function(){n.textContent=0},onUpdate:function(){n.textContent=Math.round(o.v)},onComplete:function(){n.textContent=e}})});
-  $$('.pf').forEach(function(p){G.from(p,{strokeDasharray:'0 100',duration:1.4,ease:'expo.out',scrollTrigger:st(p,'top 80%')})});
-  $$('.bands .caps').forEach(function(c){G.from(c.children,{scale:0,duration:.6,stagger:.09,ease:'back.out(1.8)',scrollTrigger:st(c,'top 86%')})});
   $$('.four p>span:first-child').forEach(function(s,i){G.from(s,{xPercent:i%2?30:-30,opacity:0,duration:1,ease:'expo.out',scrollTrigger:st(s)})});
-  $$('.way li').forEach(function(s){G.from(s,{x:60,opacity:0,duration:.8,ease:'expo.out',clearProps:'transform,opacity',scrollTrigger:st(s)})});
   var rt2,bh=0;if(W.ResizeObserver)new ResizeObserver(function(){var h=D.body.offsetHeight;if(Math.abs(h-bh)<4)return;bh=h;clearTimeout(rt2);rt2=setTimeout(function(){W.ScrollTrigger.refresh()},250)}).observe(D.body);
   W.addEventListener('load',function(){W.ScrollTrigger.refresh()});
 }
